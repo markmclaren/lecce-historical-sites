@@ -15,30 +15,36 @@
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
       <nav class="map-switcher-nav" aria-label="Seleziona mappa">
-        <a href="index.html" class="map-nav-tab">Attività Storiche</a>
-        <a href="confiscati.html" class="map-nav-tab active" aria-current="page">Beni Confiscati</a>
+        <a href="index.html" class="map-nav-tab" data-i18n="navStoriche">Attività Storiche</a>
+        <a href="confiscati.html" class="map-nav-tab active" aria-current="page" data-i18n="navConfiscati">Beni Confiscati</a>
       </nav>
 
       <header class="sidebar-header">
         <div class="header-top-row">
-          <div class="eyebrow">Comune di Lecce · Open Data Puglia</div>
-          <button type="button" class="judicial-guide-btn" id="btn-open-judicial" title="Registri catastali pre-confisca e casi giudiziari documentati">
-            <span>⚖ Catasto &amp; Casi SCU</span>
-          </button>
+          <div class="eyebrow" data-i18n="eyebrow">Comune di Lecce · Open Data Puglia</div>
+          <div class="header-actions">
+            <div class="lang-switch" role="group" aria-label="Lingua / Language">
+              <button type="button" class="lang-btn active" data-lang="it" aria-pressed="true">IT</button>
+              <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+            <button type="button" class="judicial-guide-btn" id="btn-open-judicial" data-i18n-title="judicialBtnTitle" title="Registri catastali pre-confisca e casi giudiziari documentati">
+              <span data-i18n="judicialBtn">⚖ Catasto &amp; Casi SCU</span>
+            </button>
+          </div>
         </div>
-        <h1>Immobili Confiscati &amp; Riuso Civico</h1>
-        <p class="subtitle">
+        <h1 data-i18n="pageTitle">Immobili Confiscati &amp; Riuso Civico</h1>
+        <p class="subtitle" data-i18n="pageSubtitle">
           Mappa dei beni confiscati alla criminalità organizzata nel territorio di Lecce e destinati a finalità sociali, abitative e istituzionali.
         </p>
       </header>
 
       <section class="controls-panel">
         <div class="legend-bar" aria-label="Legenda finalità sulla mappa">
-          <span class="legend-item"><span class="dot dot-sociali"></span>Finalità Sociali</span>
-          <span class="legend-item"><span class="dot dot-abitativa"></span>Emergenza Abitativa</span>
-          <span class="legend-item"><span class="dot dot-istituzionali"></span>Istituzionali</span>
-          <span class="legend-item"><span class="ring-swatch"></span>Inagibile</span>
-          <span class="legend-item"><span class="ring-swatch-judicial"></span>Caso SCU</span>
+          <span class="legend-item"><span class="dot dot-sociali"></span><span data-i18n="finSociali">Finalità Sociali</span></span>
+          <span class="legend-item"><span class="dot dot-abitativa"></span><span data-i18n="finAbitativa">Emergenza Abitativa</span></span>
+          <span class="legend-item"><span class="dot dot-istituzionali"></span><span data-i18n="finIstituzionali">Istituzionali</span></span>
+          <span class="legend-item"><span class="ring-swatch"></span><span data-i18n="legInagibile">Inagibile</span></span>
+          <span class="legend-item"><span class="ring-swatch-judicial"></span><span data-i18n="legCasoScu">Caso SCU</span></span>
         </div>
 
         <div class="search-row">
@@ -48,29 +54,30 @@
           <input
             type="search"
             id="search-input"
+            data-i18n-placeholder="searchPlaceholder"
             placeholder="Cerca via, località, assegnatario, utilizzo..."
             autocomplete="off"
           />
         </div>
 
         <div class="filter-group">
-          <span class="filter-label">Finalità del Decreto</span>
+          <span class="filter-label" data-i18n="finalitaLabel">Finalità del Decreto</span>
           <div class="filter-chips" id="finalita-chips" aria-label="Filtro finalità">
-            <button type="button" class="chip active" data-filter="all">Tutte</button>
-            <button type="button" class="chip" data-filter="Finalità Sociali">Finalità Sociali</button>
-            <button type="button" class="chip" data-filter="Emergenza Abitativa">Emergenza Abitativa</button>
-            <button type="button" class="chip" data-filter="Finalità Istituzionali">Istituzionali</button>
+            <button type="button" class="chip active" data-filter="all" data-i18n="chipAllFem">Tutte</button>
+            <button type="button" class="chip" data-filter="Finalità Sociali" data-i18n="finSociali">Finalità Sociali</button>
+            <button type="button" class="chip" data-filter="Emergenza Abitativa" data-i18n="finAbitativa">Emergenza Abitativa</button>
+            <button type="button" class="chip" data-filter="Finalità Istituzionali" data-i18n="finIstituzionali">Istituzionali</button>
           </div>
         </div>
 
         <div class="filter-group">
-          <span class="filter-label">Tipologia Immobile</span>
+          <span class="filter-label" data-i18n="tipologiaLabel">Tipologia Immobile</span>
           <div class="filter-chips" id="tipologia-chips" aria-label="Filtro tipologia immobile">
-            <button type="button" class="chip active" data-bene="all">Tutti</button>
-            <button type="button" class="chip" data-bene="Residenziale / Unità">Residenziale</button>
-            <button type="button" class="chip" data-bene="Fabbricato & Terreno">Fabbricato &amp; Terreno</button>
-            <button type="button" class="chip" data-bene="Terreno">Terreno</button>
-            <button type="button" class="chip" data-bene="Box / Deposito">Box</button>
+            <button type="button" class="chip active" data-bene="all" data-i18n="chipAllMasc">Tutti</button>
+            <button type="button" class="chip" data-bene="Residenziale / Unità" data-i18n="typeResidenziale">Residenziale</button>
+            <button type="button" class="chip" data-bene="Fabbricato & Terreno" data-i18n="typeFabbricato">Fabbricato &amp; Terreno</button>
+            <button type="button" class="chip" data-bene="Terreno" data-i18n="typeTerreno">Terreno</button>
+            <button type="button" class="chip" data-bene="Box / Deposito" data-i18n="typeBox">Box</button>
           </div>
         </div>
 
@@ -79,8 +86,8 @@
             <input type="checkbox" id="toggle-documentati" />
             <span class="ring-swatch-judicial"></span>
             <span class="toggle-text">
-              <strong>Casi con cronaca giudiziaria</strong>
-              <small>Beni con provenienza SCU / reati documentati</small>
+              <strong data-i18n="toggleJudicialTitle">Casi con cronaca giudiziaria</strong>
+              <small data-i18n="toggleJudicialSub">Beni con provenienza SCU / reati documentati</small>
             </span>
             <span class="badge-count badge-judicial-count" id="count-documentati">0</span>
           </label>
@@ -89,8 +96,8 @@
             <input type="checkbox" id="toggle-inagibile" />
             <span class="ring-swatch"></span>
             <span class="toggle-text">
-              <strong>Solo immobili inagibili</strong>
-              <small>Segnalati inagibili nel CSV o nella Relazione Patrimonio 2022</small>
+              <strong data-i18n="toggleInagibileTitle">Solo immobili inagibili</strong>
+              <small data-i18n="toggleInagibileSub">Segnalati inagibili nel CSV o nella Relazione Patrimonio 2022</small>
             </span>
             <span class="badge-count badge-inagibile-count" id="count-inagibile">0</span>
           </label>
@@ -98,12 +105,12 @@
 
         <div class="date-filter-box" aria-label="Filtro per anno del decreto">
           <div class="date-header-row">
-            <span class="filter-label">Anno del Decreto</span>
+            <span class="filter-label" data-i18n="yearLabel">Anno del Decreto</span>
             <div class="date-inputs">
               <input type="number" id="year-min-input" min="1998" max="2017" value="1998" aria-label="Anno minimo" />
               <span>–</span>
               <input type="number" id="year-max-input" min="1998" max="2017" value="2017" aria-label="Anno massimo" />
-              <button type="button" class="reset-date-btn hidden" id="btn-reset-dates" title="Ripristina tutti gli anni">Reset</button>
+              <button type="button" class="reset-date-btn hidden" id="btn-reset-dates" data-i18n="resetBtn" title="Reset">Reset</button>
             </div>
           </div>
 
@@ -115,7 +122,7 @@
           </div>
 
           <div class="era-presets" id="era-presets">
-            <button type="button" class="era-chip active" data-min="1998" data-max="2017">Tutti (1998–2017)</button>
+            <button type="button" class="era-chip active" data-min="1998" data-max="2017" data-i18n="eraAll">Tutti (1998–2017)</button>
             <button type="button" class="era-chip" data-min="1998" data-max="2007">1998–2007</button>
             <button type="button" class="era-chip" data-min="2008" data-max="2010">2008–2010</button>
             <button type="button" class="era-chip" data-min="2011" data-max="2017">2011–2017</button>
@@ -127,11 +134,11 @@
         <span id="results-summary">Caricamento dati...</span>
         <div class="toolbar-actions">
           <select id="sort-select" class="sort-select" aria-label="Ordina risultati">
-            <option value="numero">Ordine: # Bene</option>
-            <option value="oldest">Decreto più antico</option>
-            <option value="newest">Decreto più recente</option>
+            <option value="numero" data-i18n="sortNumero">Ordine: # Bene</option>
+            <option value="oldest" data-i18n="sortOldest">Decreto più antico</option>
+            <option value="newest" data-i18n="sortNewest">Decreto più recente</option>
           </select>
-          <button type="button" class="link-btn" id="btn-fit-bounds" title="Inquadra tutti i beni visibili">
+          <button type="button" class="link-btn" id="btn-fit-bounds" data-i18n="fitBtn">
             Inquadra
           </button>
         </div>
@@ -140,10 +147,10 @@
       <div class="feature-list" id="feature-list" role="list"></div>
 
       <footer class="sidebar-footer">
-        <span>Fonti:</span>
+        <span data-i18n="sourcesLabel">Fonti:</span>
         <a href="https://dati.puglia.it/v2/dataset/immobili-confiscati-alla-mafia" target="_blank" rel="noopener">Dati Puglia</a>
         <span>·</span>
-        <a href="https://amministrazionetrasparente.comune.lecce.it/docs/default-source/amministrazione-trasparente/elenco-beni-sequestrati-e-confiscati-alla-criminalita'-organizzata---anno-2022.pdf" target="_blank" rel="noopener">Catasto Art. 48</a>
+        <a href="https://amministrazionetrasparente.comune.lecce.it/docs/default-source/amministrazione-trasparente/elenco-beni-sequestrati-e-confiscati-alla-criminalita'-organizzata---anno-2022.pdf" target="_blank" rel="noopener" data-i18n="catastoLink">Catasto Art. 48</a>
         <span>·</span>
         <a href="https://openregio.it/" target="_blank" rel="noopener">OpenRegio ANBSC</a>
         <span>·</span>
@@ -152,7 +159,7 @@
     </aside>
 
     <main class="map-stage">
-      <button type="button" class="mobile-sidebar-btn" id="mobile-sidebar-btn" aria-label="Apri o chiudi elenco">
+      <button type="button" class="mobile-sidebar-btn" id="mobile-sidebar-btn" data-i18n="mobileBtn">
         Elenco &amp; Filtri
       </button>
 
@@ -172,93 +179,81 @@
     <div class="modal-card">
       <header class="modal-header">
         <div>
-          <div class="eyebrow">Codice Antimafia (D.Lgs. 159/2011, Art. 48) · Catasto &amp; Conservatoria</div>
-          <h2 id="judicial-modal-title">Registri Pre-Confisca, Catasto e Casi Documentati</h2>
+          <div class="eyebrow" data-i18n="modalEyebrow">Codice Antimafia (D.Lgs. 159/2011, Art. 48) · Catasto &amp; Conservatoria</div>
+          <h2 id="judicial-modal-title" data-i18n="modalTitle">Registri Pre-Confisca, Catasto e Casi Documentati</h2>
         </div>
         <button type="button" class="modal-close-btn" id="btn-close-judicial" aria-label="Chiudi finestra">&times;</button>
       </header>
 
       <div class="modal-body">
         <div class="signage-explanation">
-          <h3>Perché i dataset pubblici non elencano l’ex proprietario mafioso — e dove si trova la registrazione pre-confisca?</h3>
-          <p>
+          <h3 data-i18n="modalIntroHeading">Perché i dataset pubblici non elencano l’ex proprietario mafioso — e dove si trova la registrazione pre-confisca?</h3>
+          <p data-i18n-html="modalIntroP">
             Le tabelle open data comunali e dell’<strong>ANBSC</strong> omettono per legge e per scelta antimafia i nomi dei condannati: sia per la normativa sui dati giudiziari (spesso gli immobili erano intestati a <em>prestanome</em> o familiari), sia per spezzare l’identificazione simbolica del bene con il boss.
           </p>
           <ul class="anatomy-list">
-            <li><strong>La traccia catastale e ipotecaria pre-confisca esiste:</strong> in Italia ogni sequestro e confisca viene trascritto nei <strong>Registri Immobiliari (Conservatoria di Lecce)</strong> contro il precedente intestatario, agganciato a <strong>Foglio, Particella e Subalterno</strong> del Catasto.</li>
-            <li><strong>Identificativi Catastali e codici ANBSC integrati sulla mappa:</strong> incrociando il dataset con il registro <em>Art. 48 L. 161/2017</em> del Comune di Lecce, abbiamo associato a <strong>22 voci su 27</strong> il codice nazionale <code>I-LE-...</code> e gli estremi catastali esatti. Con questi estremi chiunque (tramite SPID/CIE su <em>Agenzia delle Entrate / SISTER</em>) può richiedere una <strong>Visura Catastale Storica</strong> o un’<strong>Ispezione Ipotecaria</strong> che mostra l’intera catena dei proprietari precedenti e il decreto del Tribunale.</li>
-            <li><strong>Volture catastali non ancora aggiornate:</strong> nel monitoraggio comunale 2022, ben <strong>15 immobili su 20</strong> risultavano ancora con <em>“Intestato/volturato in Catasto all’Ente destinatario: NO”</em>, a conferma della complessità burocratica dei passaggi post-confisca.</li>
+            <li data-i18n-html="modalBullet1"><strong>La traccia catastale e ipotecaria pre-confisca esiste:</strong> in Italia ogni sequestro e confisca viene trascritto nei <strong>Registri Immobiliari (Conservatoria di Lecce)</strong> contro il precedente intestatario, agganciato a <strong>Foglio, Particella e Subalterno</strong> del Catasto.</li>
+            <li data-i18n-html="modalBullet2"><strong>Identificativi Catastali e codici ANBSC integrati sulla mappa:</strong> incrociando il dataset con il registro <em>Art. 48 L. 161/2017</em> del Comune di Lecce, abbiamo associato a <strong>22 voci su 27</strong> il codice nazionale <code>I-LE-...</code> e gli estremi catastali esatti. Con questi estremi chiunque (tramite SPID/CIE su <em>Agenzia delle Entrate / SISTER</em>) può richiedere una <strong>Visura Catastale Storica</strong> o un’<strong>Ispezione Ipotecaria</strong> che mostra l’intera catena dei proprietari precedenti e il decreto del Tribunale.</li>
+            <li data-i18n-html="modalBullet3"><strong>Volture catastali non ancora aggiornate:</strong> nel monitoraggio comunale 2022, ben <strong>15 immobili su 20</strong> risultavano ancora con <em>“Intestato/volturato in Catasto all’Ente destinatario: NO”</em>, a conferma della complessità burocratica dei passaggi post-confisca.</li>
           </ul>
         </div>
 
-        <h3 class="tiers-heading">Casi Giudiziari e Riusi Simbolici Documentati a Lecce</h3>
+        <h3 class="tiers-heading" data-i18n="modalCasesHeading">Casi Giudiziari, Revoche e Riusi Simbolici Documentati a Lecce</h3>
         <div class="judicial-cases-grid">
           <article class="judicial-case-card">
             <div class="case-kicker">Bene #1 · ANBSC I-LE-8231 · C.T. Foglio 137</div>
-            <h4>Masseria Cuti / Ghermi — Angelo Vincenti (SCU)</h4>
-            <p>
-              Complesso rurale di <strong>29.746 m²</strong> confiscato negli anni ’90 ad <strong>Angelo Vincenti</strong>, capo storico della <em>Sacra Corona Unita</em>, condannato per art. 416-bis c.p. e come mandante del fallito attentato dinamitardo del gennaio 1992 al treno Lecce–Zurigo. Il progetto di un campo Rom si arenò per l’opposizione di Surbo, con la perdita di oltre un milione di euro; nel <strong>2016</strong> vi aprì un dormitorio da 25 posti. Nel dicembre 2021 è stato assegnato alla <strong>Croce Rossa Italiana – Puglia</strong>.
+            <h4 data-i18n="case1Title">Masseria Cuti / Ghermi — Angelo Vincenti (SCU)</h4>
+            <p data-i18n-html="case1Desc">
+              Complesso rurale di <strong>29.746 m²</strong> confiscato negli anni ’90 ad <strong>Angelo Vincenti</strong>, capo storico della <em>Sacra Corona Unita</em>, condannato per art. 416-bis c.p. e come mandante del fallito attentato dinamitardo del 6 gennaio 1992 al treno Lecce–Zurigo. Nel dicembre 2021 è stato assegnato alla <strong>Croce Rossa Italiana – Puglia</strong>.
             </p>
-            <button type="button" class="tier-action-btn" data-jump-numero="1">Vai al Bene #1 sulla mappa &rarr;</button>
+            <button type="button" class="tier-action-btn" data-jump-numero="1" data-i18n="case1Btn">Vai al Bene #1 sulla mappa &rarr;</button>
           </article>
 
           <article class="judicial-case-card">
             <div class="case-kicker">Bene #13 · ANBSC I-LE-162304 · Foglio 175, Part. 440</div>
-            <h4>Villa di Via Melica 4 — Filippo Cerfeda (SCU)</h4>
-            <p>
-              Ex villa del boss SCU <strong>Filippo Cerfeda</strong> (perseguito per art. 416-bis c.p., narcotraffico internazionale, omicidi, estorsioni e usura; catturato ad Amsterdam nel 2003). Dopo un raid vandalico e furto di materiali edili durante i lavori, è stata finanziata con oltre <strong>232.000 €</strong> (PNRR) come casa per l’autonomia di persone con disabilità. Nel 2013 i giudici avevano proposto i terreni di Cerfeda vicino al carcere per la Cittadella della Giustizia.
+            <h4 data-i18n="case13Title">Villa di Via Melica 4 — Filippo Cerfeda (SCU)</h4>
+            <p data-i18n-html="case13Desc">
+              Ex villa del boss SCU <strong>Filippo Cerfeda</strong> (perseguito per art. 416-bis c.p., narcotraffico internazionale, omicidi, estorsioni e usura; catturato ad Amsterdam nel 2003). Dopo un raid vandalico e furto di materiali edili durante i lavori, è stata finanziata con oltre <strong>232.000 €</strong> (PNRR) come casa per l’autonomia di persone con disabilità.
             </p>
-            <button type="button" class="tier-action-btn" data-jump-numero="13">Vai al Bene #13 sulla mappa &rarr;</button>
+            <button type="button" class="tier-action-btn" data-jump-numero="13" data-i18n="case13Btn">Vai al Bene #13 sulla mappa &rarr;</button>
           </article>
 
           <article class="judicial-case-card">
-            <div class="case-kicker">Bene #4 · ANBSC I-LE-104299 · Foglio 108</div>
-            <h4>Località Caracci — Ex deposito Matarrelli</h4>
-            <p>
-              Ex deposito di <strong>Giuseppe Mauro Matarrelli</strong>, condannato per concorso esterno in associazione mafiosa perché ritenuto vicino al clan Cerfeda. Divenne area per una scuola comunale di motocross; nel <strong>2018</strong> fu scelto per la Cittadella della Giustizia (<strong>317 milioni €</strong> stimati, 70 disponibili), progetto unitario tramontato nel 2024. <em>Abbinamento dedotto da uso e posizione, non da un dato catastale.</em>
+            <div class="case-kicker">Bene #2 · Torre Rinalda · Confisca Revocata</div>
+            <h4 data-i18n="case2Title">Via Terracina — Caso Giovanni Dell’Anna (Assolto)</h4>
+            <p data-i18n-html="case2Desc">
+              Scomparso dai registri comunali 2021–2022: documenta il clamoroso caso di <strong>Giovanni Dell’Anna</strong>, accusato dal pentito Cerfeda di essere il “cassiere” delle bische SCU, con sequestro (2004) e confisca fino al 2010 a Torre Rinalda. Assolto nel <strong>2018</strong> dopo 14 anni (dimostrata una vincita di 450.000 € al casinò di Venezia), nel <strong>2019</strong> il Tribunale ha revocato la confisca restituendogli i beni.
             </p>
-            <button type="button" class="tier-action-btn" data-jump-numero="4">Vai al Bene #4 sulla mappa &rarr;</button>
+            <button type="button" class="tier-action-btn" data-jump-numero="2" data-i18n="case2Btn">Vai al Bene #2 sulla mappa &rarr;</button>
           </article>
 
           <article class="judicial-case-card">
             <div class="case-kicker">Beni #18 &amp; #14 · ANBSC I-LE-224294 / I-LE-224309</div>
-            <h4>San Cataldo &amp; Cucchiarari — SCU &amp; Abusi Demoliti</h4>
-            <p>
-              Immobile costiero in Via Recanati (<strong>Foglio 167, Part. 331</strong>) e terreno (<strong>Foglio 185, Part. 213</strong>) confiscati alla <em>Sacra Corona Unita</em>: due dei tre corpi edilizi erano abusivi e sono stati demoliti dal Comune nel progetto PON Legalità <em>“Faro di Comunità”</em>. Oggi è un centro giovanile e di sport acquatici, candidato nel novembre 2026 a un bando da circa <strong>400.000 €</strong>.
+            <h4 data-i18n="case18Title">San Cataldo &amp; Cucchiarari — SCU &amp; Abusi Demoliti</h4>
+            <p data-i18n-html="case18Desc">
+              Immobile costiero in Via Recanati (<strong>Foglio 167, Part. 331</strong>) e terreno (<strong>Foglio 185, Part. 213</strong>) confiscati alla <em>Sacra Corona Unita</em>: due dei tre corpi edilizi erano abusivi e sono stati demoliti dal Comune nel progetto PON Legalità <em>“Faro di Comunità”</em>.
             </p>
-            <button type="button" class="tier-action-btn" data-jump-numero="18">Vai al Bene #18 sulla mappa &rarr;</button>
+            <button type="button" class="tier-action-btn" data-jump-numero="18" data-i18n="case18Btn">Vai al Bene #18 sulla mappa &rarr;</button>
           </article>
 
           <article class="judicial-case-card">
             <div class="case-kicker">Bene #7 · ANBSC I-LE-97749 · Foglio 238</div>
-            <h4>Viale Grassi 111/A — Richiesto dalla Guardia di Finanza</h4>
-            <p>
+            <h4 data-i18n="case7Title">Viale Grassi 111/A — Richiesto dalla Guardia di Finanza</h4>
+            <p data-i18n-html="case7Desc">
               Abitazione di <strong>210 m²</strong> con terreno sottratta alla criminalità organizzata: dopo una prima destinazione a emergenza abitativa / Croce Rossa, nella <em>Relazione Patrimonio 2022</em> risulta oggetto di formale richiesta di utilizzo istituzionale da parte del <strong>Comando della Guardia di Finanza</strong>.
             </p>
-            <button type="button" class="tier-action-btn" data-jump-numero="7">Vai al Bene #7 sulla mappa &rarr;</button>
+            <button type="button" class="tier-action-btn" data-jump-numero="7" data-i18n="case7Btn">Vai al Bene #7 sulla mappa &rarr;</button>
           </article>
 
+          <article class="judicial-case-card">
+            <div class="case-kicker">Bene #19 · ANBSC I-LE-9837-S · Foglio 126</div>
+            <h4 data-i18n="case19Title">Via delle Acacie — Casa Rifugio Antiviolenza PNRR</h4>
+            <p data-i18n-html="case19Desc">
+              Abitazione con 887 m² di terreni confiscata nel 2017 e finanziata con <strong>390.000 € PNRR</strong> per il progetto <em>“Ricomincio da me”</em>: riconvertita in <strong>Casa Rifugio protetta</strong> di secondo livello per donne vittime di violenza e i loro figli.
+            </p>
+            <button type="button" class="tier-action-btn" data-jump-numero="19" data-i18n="case19Btn">Vai al Bene #19 sulla mappa &rarr;</button>
+          </article>
         </div>
-
-        <h3 class="tiers-heading">Cronologia dei reati e dei processi</h3>
-        <ul class="reati-list reati-timeline" id="reati-timeline"></ul>
-
-        <h3 class="tiers-heading">Altri casi a Lecce, non presenti sulla mappa</h3>
-        <ul class="reati-list reati-timeline">
-          <li class="reato-item">
-            <span class="reato-date">Confisca 2001 · via Monteroni</span>
-            <strong>La villa con la stanza blindata, oggi sede della Forestale</strong>
-            <span>Casa di 450 m² su tre piani appartenuta a Gaetano Giangrande, del clan Giangrande della Sacra Corona Unita di Squinzano: vetri blindati e stanza di sicurezza nel seminterrato. Secondo la fonte fu pagata con i proventi di sofisticazione del vino e riciclaggio.</span>
-            <a href="https://www.quotidianodipuglia.it/lecce/salento_tutti_beni_confiscati_scu_terzo_posto_tesoro_milionario_quanti_sono-7836799.html" target="_blank" rel="noopener">Quotidiano di Puglia ↗</a>
-          </li>
-          <li class="reato-item">
-            <span class="reato-date">2014–2015 · indirizzo non indicato dalle fonti</span>
-            <strong>L’alloggio confiscato e il fratello del boss</strong>
-            <span>L’inchiesta sulle case popolari di Lecce ipotizzò il tentativo di far avere un immobile confiscato alla mafia al fratello di un boss. Secondo gli inquirenti il piano fallì dopo una perquisizione negli uffici comunali nel marzo 2015.</span>
-            <span><em>Esito:</em> ipotesi d’accusa; esito di questo episodio non accertato. Il processo principale sulle case popolari ha avuto 12 condanne in appello (2025).</span>
-            <a href="https://www.ilfattoquotidiano.it/2018/09/10/lecce-case-popolari-e-voti-il-gip-lex-assessore-su-richiesta-del-senatore-marti-lega-provo-a-darne-una-a-fratello-boss/4616656/" target="_blank" rel="noopener">Il Fatto Quotidiano, 10 settembre 2018 ↗</a>
-          </li>
-        </ul>
       </div>
     </div>
   </div>
