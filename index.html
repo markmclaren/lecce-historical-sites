@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lecce — Attività Storiche e di Tradizione</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%235b84ab' stroke='%23f0c300' stroke-width='3.5'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@600;700&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <header class="sidebar-header">
+        <div class="header-top-row">
+          <div class="eyebrow">Comune di Lecce · Open Data Puglia</div>
+          <button type="button" class="plaque-guide-btn" id="btn-open-signage" title="Scopri come funzionano le targhe storiche regionali">
+            <span class="mini-plaque-icon" aria-hidden="true"></span>
+            <span>Targhe Storiche</span>
+          </button>
+        </div>
+        <h1>Attività Storiche &amp; di Tradizione</h1>
+        <p class="subtitle">
+          Mappa interattiva delle botteghe artigiane, dei negozi e dei locali storici di Lecce riconosciuti dalla Regione Puglia (L.R. 30/2021).
+        </p>
+      </header>
+
+      <section class="controls-panel">
+        <div class="legend-bar" aria-label="Legenda settori sulla mappa">
+          <span class="legend-item"><span class="dot dot-artigianato"></span>Artigianato</span>
+          <span class="legend-item"><span class="dot dot-commercio"></span>Commercio</span>
+          <span class="legend-item"><span class="dot dot-ristorazione"></span>Ristorazione</span>
+          <span class="legend-item"><span class="dot dot-patrimonio"></span>70+ Patrimonio</span>
+        </div>
+
+        <div class="search-row">
+          <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <path fill="currentColor" d="M10.5 3a7.5 7.5 0 015.96 12.06l4.24 4.24-1.41 1.41-4.24-4.24A7.5 7.5 0 1110.5 3zm0 2a5.5 5.5 0 100 11 5.5 5.5 0 000-11z"/>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Cerca insegna, via, attività, anno..."
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Settore</span>
+          <div class="filter-chips" id="sector-chips" aria-label="Filtro settore">
+            <button type="button" class="chip active" data-filter="all">Tutti</button>
+            <button type="button" class="chip" data-filter="Artigianato">Artigianato</button>
+            <button type="button" class="chip" data-filter="Commercio">Commercio</button>
+            <button type="button" class="chip" data-filter="Somministrazione/Ristorazione">Ristorazione</button>
+          </div>
+        </div>
+
+        <div class="filter-group tier-filter-box">
+          <div class="filter-label-row">
+            <span class="filter-label">Fascia Targa Storica (L.R. 30/2021)</span>
+            <button type="button" class="inline-help-link" id="btn-inline-signage">Come funziona?</button>
+          </div>
+          <div class="filter-chips" id="tier-chips" aria-label="Filtro fascia targa">
+            <button type="button" class="chip chip-tier active" data-tier="all">Tutte</button>
+            <button type="button" class="chip chip-tier" data-tier="30+">30+ Attività Storica</button>
+            <button type="button" class="chip chip-tier" data-tier="40+">40+ Di Tradizione</button>
+            <button type="button" class="chip chip-tier" data-tier="70+">70+ Patrimonio Puglia</button>
+          </div>
+        </div>
+
+        <div class="date-filter-box" aria-label="Filtro per anno di fondazione">
+          <div class="date-header-row">
+            <span class="filter-label">Anno di fondazione</span>
+            <div class="date-inputs">
+              <input type="number" id="year-min-input" min="1886" max="1993" value="1886" aria-label="Anno minimo" />
+              <span>–</span>
+              <input type="number" id="year-max-input" min="1886" max="1993" value="1993" aria-label="Anno massimo" />
+              <button type="button" class="reset-date-btn hidden" id="btn-reset-dates" title="Ripristina tutti gli anni">Reset</button>
+            </div>
+          </div>
+
+          <div class="dual-range-wrap">
+            <div class="range-track-bg"></div>
+            <div class="range-track-fill" id="range-track-fill"></div>
+            <input type="range" id="year-min-range" min="1886" max="1993" value="1886" step="1" aria-label="Cursore anno minimo" />
+            <input type="range" id="year-max-range" min="1886" max="1993" value="1993" step="1" aria-label="Cursore anno massimo" />
+          </div>
+
+          <div class="era-presets" id="era-presets">
+            <button type="button" class="era-chip active" data-min="1886" data-max="1993">Tutti (1886–1993)</button>
+            <button type="button" class="era-chip" data-min="1886" data-max="1945">&le; 1945</button>
+            <button type="button" class="era-chip" data-min="1946" data-max="1970">1946–1970</button>
+            <button type="button" class="era-chip" data-min="1971" data-max="1985">1971–1985</button>
+            <button type="button" class="era-chip" data-min="1986" data-max="1993">1986–1993</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="results-toolbar">
+        <span id="results-summary">Caricamento dati...</span>
+        <div class="toolbar-actions">
+          <select id="sort-select" class="sort-select" aria-label="Ordina risultati">
+            <option value="alpha">Ordine: A–Z</option>
+            <option value="oldest">Più antichi</option>
+            <option value="newest">Più recenti</option>
+          </select>
+          <button type="button" class="link-btn" id="btn-fit-bounds" title="Inquadra tutte le attività visibili">
+            Inquadra
+          </button>
+        </div>
+      </div>
+
+      <div class="feature-list" id="feature-list" role="list"></div>
+
+      <footer class="sidebar-footer">
+        <span>Fonte:</span>
+        <a href="https://dati.puglia.it/v2/dataset/elenco-regionale-delle-attivita-storiche-e-di-tradizione-della-puglia-l-r-n-30-2021-e-s-m-i" target="_blank" rel="noopener">Elenco Regionale Attività Storiche (Dati Puglia)</a>
+        <span>·</span>
+        <a href="data/attivita_storiche.geojson" target="_blank" rel="noopener">GeoJSON</a>
+      </footer>
+    </aside>
+
+    <main class="map-stage">
+      <button type="button" class="mobile-sidebar-btn" id="mobile-sidebar-btn" aria-label="Apri o chiudi elenco">
+        Elenco &amp; Filtri
+      </button>
+
+      <div class="basemap-switcher" role="group" aria-label="Stile mappa OpenFreeMap">
+        <span class="switcher-label">OpenFreeMap</span>
+        <button type="button" class="style-btn active" data-style="liberty">Liberty</button>
+        <button type="button" class="style-btn" data-style="positron">Positron</button>
+        <button type="button" class="style-btn" data-style="bright">Bright</button>
+      </div>
+
+      <div id="map" role="region" aria-label="Mappa interattiva delle attività storiche di Lecce"></div>
+    </main>
+  </div>
+
+  <!-- Modal: Guida alle Targhe & Segnaletica L.R. 30/2021 -->
+  <div class="modal-backdrop hidden" id="signage-modal" role="dialog" aria-modal="true" aria-labelledby="signage-modal-title">
+    <div class="modal-card">
+      <header class="modal-header">
+        <div>
+          <div class="eyebrow">Legge Regionale Puglia n. 30/2021 · D.G.R. 2002/2021</div>
+          <h2 id="signage-modal-title">Come funzionano le Targhe delle Attività Storiche</h2>
+        </div>
+        <button type="button" class="modal-close-btn" id="btn-close-signage" aria-label="Chiudi finestra">&times;</button>
+      </header>
+
+      <div class="modal-body">
+        <div class="signage-hero-grid">
+          <figure class="real-plaque-figure">
+            <img src="PXL_20261218_120539501.jpg" alt="Targa ufficiale Regione Puglia Attività Storiche fotografata a Lecce" loading="lazy" />
+            <figcaption>
+              <strong>Targa ufficiale esposta a Lecce</strong> — Lamiera bombata e smaltata in blu Puglia e giallo ocra (realizzata da <em>Antiche Insegne – Torino</em> su disciplinare del <em>Manuale d’uso del marchio</em>, A.D. n. 187/2022).
+            </figcaption>
+          </figure>
+
+          <div class="signage-explanation">
+            <h3>Chi riceve la targa storica e cosa significa?</h3>
+            <p>
+              La targa storica non è una semplice insegna decorativa: viene concessa dalla <strong>Regione Puglia</strong> esclusivamente alle imprese iscritte nell’<strong>Elenco Regionale delle Attività Storiche e di Tradizione</strong> tramite specifico <em>Atto Dirigenziale</em>, previa istruttoria presentata attraverso i Centri di Assistenza Tecnica accreditati (<strong>CAT</strong> per il commercio e la ristorazione, <strong>CATA</strong> per l’artigianato).
+            </p>
+            <ul class="anatomy-list">
+              <li><strong>Stemma istituzionale in alto:</strong> l’emblema ottagonale della Regione Puglia con l’ulivo e i colori regionali certifica l’iscrizione all’Albo ufficiale.</li>
+              <li><strong>Tre macro-settori (Art. 2):</strong> <em>Negozi storici</em> (commercio al dettaglio), <em>Botteghe artigiane storiche</em> (produzione e vendita diretta) e <em>Locali storici</em> (ristorazione e bar).</li>
+              <li><strong>Tre fasce di anzianità (30, 40 e 70+ anni):</strong> la dicitura attribuita nell’Elenco Regionale dipende dagli anni di attività ininterrotta e dalla conservazione di arredi, architetture e insegne d’epoca.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="tiers-heading">Le 3 Fasce di Riconoscimento a Lecce</h3>
+        <div class="tiers-grid">
+          <div class="tier-card">
+            <div class="tier-plaque-preview" id="modal-plaque-30"></div>
+            <div class="tier-info">
+              <span class="tier-pill pill-30">Fascia 30+ anni</span>
+              <h4>Attività Storica / Artigiana Storica</h4>
+              <p>Almeno <strong>30 anni</strong> di continuità dell’insegna e del settore merceologico (ammesso il trasferimento di sede purché nello stesso quartiere). Corrisponde alla targa <em>“ATTIVITÀ STORICHE”</em> in foto.</p>
+              <button type="button" class="tier-action-btn" data-select-tier="30+">
+                Mostra sulla mappa (<span id="modal-count-30">30</span>)
+              </button>
+            </div>
+          </div>
+
+          <div class="tier-card">
+            <div class="tier-plaque-preview" id="modal-plaque-40"></div>
+            <div class="tier-info">
+              <span class="tier-pill pill-40">Fascia 40+ anni</span>
+              <h4>Negozio, Bottega o Locale Storico</h4>
+              <p>Almeno <strong>40 anni</strong> continuativi nella <strong>stessa sede fisica</strong>, con conservazione di arredi, strumenti di lavoro, finiture architettoniche originali o testimonianze culturali documentate.</p>
+              <button type="button" class="tier-action-btn" data-select-tier="40+">
+                Mostra sulla mappa (<span id="modal-count-40">29</span>)
+              </button>
+            </div>
+          </div>
+
+          <div class="tier-card">
+            <div class="tier-plaque-preview" id="modal-plaque-70"></div>
+            <div class="tier-info">
+              <span class="tier-pill pill-70">Fascia 70+ anni · Eccellenza</span>
+              <h4>Patrimonio di Puglia</h4>
+              <p>Almeno <strong>70 anni</strong> di attività ininterrotta con pregio storico-culturale d’eccellenza. A Lecce comprende 9 istituzioni storiche fondate tra il <strong>1886</strong> e il <strong>1939</strong>.</p>
+              <button type="button" class="tier-action-btn" data-select-tier="70+">
+                Mostra sulla mappa (<span id="modal-count-70">9</span>)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="signage-note">
+          <strong>Hai visto una targa storica in città non ancora presente sulla mappa?</strong>
+          L’Elenco Regionale viene aggiornato periodicamente con nuove Determine Dirigenziali (i dati attuali arrivano all’<em>A.D. n. 196 del 24/09/2026</em>, con 68 attività nel Comune di Lecce e 273 nell’intera provincia).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

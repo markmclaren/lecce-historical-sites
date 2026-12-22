@@ -1,0 +1,2333 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.180196,
+          40.3488096
+        ]
+      },
+      "properties": {
+        "id": "456492/2026",
+        "ragione_sociale": "PANIFICIO ARSIENI S.A.S. DI GRECO TERESA & C.",
+        "insegna": "PANIFICIO ARSIENI",
+        "provincia": "Lecce",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "PIAZZA CONGEDO 9",
+        "settore": "Artigianato",
+        "ateco": "10.71.10",
+        "attivita": "produzione pane e prodotti da forno",
+        "anno_inizio": 1979,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 196 del 24/09/2026",
+        "coordinate_source": "geocoded",
+        "storia": "L'azienda si presenta come attiva dal 1956, da tre generazioni; il registro regionale indica il 1979. Dal 2003 ha una seconda sede a San Cataldo.",
+        "fonte_info": "https://www.leggimenu.it/menu/panificioarsieni"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1798642,
+          40.3565283
+        ]
+      },
+      "properties": {
+        "id": "534913/2026",
+        "ragione_sociale": "BUTTAZZO GERARDO",
+        "insegna": "GERARDO BARBER SHOP",
+        "provincia": "Lecce",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "via DUCA D'AOSTA 86",
+        "settore": "Artigianato",
+        "ateco": "96.21.00",
+        "attivita": "PARRUCCHIERE- BARBIERE",
+        "anno_inizio": 1986,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 196 del 24/09/2026",
+        "coordinate_source": "geocoded",
+        "telefono": "340 3727287",
+        "sito": "https://gerardobarbershop.it/",
+        "sito_stato": "verificato",
+        "storia": "Aperto nel 1986 da Gerardo, che oggi lavora con il figlio Ivano.",
+        "fonte_info": "https://barbiere-gerardo.business.site/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1659492,
+          40.3460189
+        ]
+      },
+      "properties": {
+        "id": "351736/2025",
+        "ragione_sociale": "GESTIBAR *SRL",
+        "insegna": "GESTIBAR SRL",
+        "provincia": "Lecce",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "PIAZZALE ORONZO MASSARI SNC",
+        "settore": "Somministrazione/Ristorazione",
+        "ateco": "56.3",
+        "attivita": "BAR - TABACCHI",
+        "anno_inizio": 1977,
+        "riconoscimento": "LOCALE STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "LOCALI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 390 del 18/12/2025",
+        "coordinate_source": "geocoded",
+        "storia": "Alla stazione ferroviaria di Lecce, dove gestisce anche l'edicola.",
+        "fonte_info": "https://virginiademartin.it/edicola-della-stazione-gestibar-srl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1631911,
+          40.3495135
+        ]
+      },
+      "properties": {
+        "id": "354894/2025",
+        "ragione_sociale": "LAVANDERIA RIZZO MANUELE",
+        "insegna": "LAVANDERIA RIZZO",
+        "provincia": "Lecce",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "VIA OTRANTO 31",
+        "settore": "Artigianato",
+        "ateco": "96.01.2",
+        "attivita": "LAVANDERIA A SECCO",
+        "anno_inizio": 1978,
+        "riconoscimento": "BOTTEGA ARTIGIANA STORICA E DI TRADIZIONE",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "BOTTEGHE",
+          "ARTIGIANE STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 390 del 18/12/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "333 6016130",
+        "fonte_info": "https://www.paginegialle.it/puglia/lecce/lavanderie.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1785324,
+          40.3632723
+        ]
+      },
+      "properties": {
+        "id": "354835/2025",
+        "ragione_sociale": "SANTAFE' DI MUSARO' GIUSEPPE",
+        "insegna": "SANTA FE' DIFFUSIONE MODA",
+        "provincia": "Lecce",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "VIA VECCHIA FRIGOLE 22/A",
+        "settore": "Commercio",
+        "ateco": "47.71",
+        "attivita": "COMMERCIO AL MINUTO ARTICOLI DI ABBIGLIAMENTO",
+        "anno_inizio": 1990,
+        "riconoscimento": "ATTIVITA' STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA'",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 390 del 18/12/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 390094",
+        "social": "https://www.facebook.com/Santafediffusionemoda/",
+        "fonte_info": "https://www.aquileincommercio.it/profile-1185344-santa-f-diffusione-moda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1734569,
+          40.3540962
+        ]
+      },
+      "properties": {
+        "id": "409632/2025",
+        "ragione_sociale": "\"CASA DELLA SPOSA MARIAGES\" DI BAGORDO MARIA TERESA",
+        "insegna": "CASA DELLA SPOSA DI BAGORDO",
+        "provincia": "Lecce",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "VIA MATTEOTTI 31",
+        "settore": "Artigianato",
+        "ateco": "14.21.10",
+        "attivita": "CONFEZIONE ABITI DA SPOSA",
+        "anno_inizio": 1967,
+        "riconoscimento": "BOTTEGA ARTIGIANA STORICA E DI TRADIZIONE",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "BOTTEGHE",
+          "ARTIGIANE STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 390 del 18/12/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 247503",
+        "sito": "https://www.casadellasposalecce.it/",
+        "sito_stato": "verificato",
+        "storia": "Atelier fondato da Maria Teresa Bagordo; il sito indica il 1965, il registro regionale il 1967.",
+        "fonte_info": "https://www.casadellasposalecce.it/atelier/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.176165,
+          40.3445707
+        ]
+      },
+      "properties": {
+        "id": "351753/2025",
+        "ragione_sociale": "PIANTE E FIORI DI DE DONATIS PATRIZIA",
+        "insegna": "PIANTE E FIORI DE DONATIS",
+        "provincia": "Lecce",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "VIA LAZIO 23",
+        "settore": "Commercio",
+        "ateco": "86.90.42",
+        "attivita": "PIANTE E FIORI",
+        "anno_inizio": 1973,
+        "riconoscimento": "NEGOZIO STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "NEGOZI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 390 del 18/12/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "377 3586528",
+        "storia": "Allo stesso indirizzo ha sede l'agenzia di onoranze funebri De Donatis.",
+        "fonte_info": "https://www.euroflora.it/catalogo/de-donatis-lecce"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1787629,
+          40.3539083
+        ]
+      },
+      "properties": {
+        "id": "347664/2025",
+        "ragione_sociale": "PROFUMERIA LIGUORI DAL 1928 DI ROSSANA LIGUORI",
+        "insegna": "PROFUMERIA LIGUORI",
+        "provincia": "Lecce",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "PIAZZA MAZZINI 5",
+        "settore": "Commercio",
+        "ateco": "47.75.1",
+        "attivita": "COMMERCIO AL DETTAGLIO DI ARTICOLI DI PROFUMERIA",
+        "anno_inizio": 1963,
+        "riconoscimento": "NEGOZIO STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "NEGOZI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 390 del 18/12/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 314873",
+        "sito": "https://profumerialiguoridal1928.com/",
+        "sito_stato": "verificato",
+        "storia": "L'insegna si presenta come attiva dal 1928; il registro regionale indica il 1963.",
+        "fonte_info": "https://profumerialiguoridal1928.com/policies/contact-information"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1645081,
+          40.3557561
+        ]
+      },
+      "properties": {
+        "id": "368821/2025",
+        "ragione_sociale": "CELESTE PASSABI' GIOVANNI",
+        "insegna": "Celeste Passabì Giovanni",
+        "provincia": "Lecce",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "VIA DI VASTE 38",
+        "settore": "Commercio",
+        "ateco": "47.21.01",
+        "attivita": "Commercio al dettaglio di frutta e verdura fresca",
+        "anno_inizio": 1990,
+        "riconoscimento": "ATTIVITA' STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA'",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 390 del 18/12/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 303077",
+        "fonte_info": "https://www.paginegialle.it/lecce-le/frutta-e-verdura/celeste-passabi-giovanni"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1612594,
+          40.3525707
+        ]
+      },
+      "properties": {
+        "id": "454899/2025",
+        "ragione_sociale": "PANIFICIO G.F.G. FRANCHINI S.R.L.",
+        "insegna": "PANIFICIO FRANCHINI",
+        "provincia": "Lecce",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "VIA REDIPUGLIA 22/A",
+        "settore": "Artigianato",
+        "ateco": "10.71.10",
+        "attivita": "panificio",
+        "anno_inizio": 1976,
+        "riconoscimento": "BOTTEGA ARTIGIANA STORICA E DI TRADIZIONE",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "BOTTEGHE",
+          "ARTIGIANE STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 390 del 18/12/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 242572",
+        "fonte_info": "https://www.tripadvisor.it/Restaurant_Review-g194791-d6673023-Reviews-Panificio_Franchini-Lecce_Province_of_Lecce_Puglia.html",
+        "nota_indirizzo": "Tripadvisor lo segnala come chiuso: da verificare."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1844573,
+          40.3534322
+        ]
+      },
+      "properties": {
+        "id": "2005/2023",
+        "ragione_sociale": "Orolforniture di De Giorgi Vito sas",
+        "insegna": "OROLFORNITURE",
+        "provincia": "Lecce",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via O. Massa, 8",
+        "settore": "Commercio",
+        "ateco": "47,77",
+        "attivita": "Commercio al dettaglio di orologi, forniture e utensileria per orologi",
+        "anno_inizio": 1975,
+        "riconoscimento": "ATTIVITA' STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA'",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 390 del 18/12/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 314150",
+        "sito": "https://www.orolforniture.com/",
+        "sito_stato": "verificato",
+        "fonte_info": "https://trova-aperto.it/lecce/orolforniture-sas-211578"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1606092,
+          40.3538711
+        ]
+      },
+      "properties": {
+        "id": "350193/2025",
+        "ragione_sociale": "BAR SAN PIO DI COLELLA MASSIMILIANO",
+        "insegna": "BAR SAN PIO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "VIA DELLE ANIME 45",
+        "settore": "Somministrazione/Ristorazione",
+        "ateco": "56.3",
+        "attivita": "BAR CAFFE'",
+        "anno_inizio": 1966,
+        "riconoscimento": "LOCALE STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "LOCALI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 101 del 7/04/2025",
+        "coordinate_source": "geocoded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1736394,
+          40.3471013
+        ]
+      },
+      "properties": {
+        "id": "348800/2025",
+        "ragione_sociale": "FRANCO MAURO",
+        "insegna": "PASTICCERIA CARMELINO CAPPA",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "VIA LEUCA 35",
+        "settore": "Artigianato",
+        "ateco": "10.71.2",
+        "attivita": "Gelateria e pasticceria",
+        "anno_inizio": 1963,
+        "riconoscimento": "BOTTEGA ARTIGIANA STORICA E DI TRADIZIONE",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "BOTTEGHE",
+          "ARTIGIANE STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 101 del 7/04/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 304549",
+        "storia": "Pasticceria di tre generazioni nota semplicemente come Carmelino. Il fondatore Carmelino Cappa è morto nel 2022. Alcune fonti indicano il 1961, il registro regionale il 1963.",
+        "fonte_info": "https://2night.it/dc92ef-/gli-ulivi-secolari-della-ristorazione-locali-di-lecce-con-una-storia-di-40-anni-piu.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1836918,
+          40.3549372
+        ]
+      },
+      "properties": {
+        "id": "447514/2024",
+        "ragione_sociale": "De Tommasi Studio Ottico di De Tommasi Fabio",
+        "insegna": "DE TOMMASI STUDIO OTTICO DI DE TOMMASI FABIO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Cesare Battisti, 96 B/C",
+        "settore": "Commercio",
+        "ateco": "47.78.2",
+        "attivita": "Ottico produzione lenti e montature. Dal 13.3.1986 vendita al dettaglio di articoli ottici",
+        "anno_inizio": 1985,
+        "riconoscimento": "ATTIVITA' STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA'",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 101 del 7/04/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 315038",
+        "social": "https://www.facebook.com/OtticaDeTommasiFabio/",
+        "fonte_info": "https://www.coobiz.it/azienda/lecce-ottico-produzione/co4818128"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.169247,
+          40.365709
+        ]
+      },
+      "properties": {
+        "id": "451342/2024",
+        "ragione_sociale": "Pinto Oronzo",
+        "insegna": "OFFICINA PINTO - \"MESCIU PINTU\"",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Adriatica, 129/129A",
+        "settore": "Artigianato",
+        "ateco": "45.20.1",
+        "attivita": "Meccatronica",
+        "anno_inizio": 1958,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 101 del 7/04/2025",
+        "coordinate_source": "geocoded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1797374,
+          40.3515517
+        ]
+      },
+      "properties": {
+        "id": "454467/2024",
+        "ragione_sociale": "Laboratorio Cornici e Restauri \"Donno\" di Donno Vincenzo",
+        "insegna": "DONNO VINCENZO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via B. Mazzarella, 31/33",
+        "settore": "Artigianato",
+        "ateco": "16.29.4",
+        "attivita": "Corniciaio restauratore",
+        "anno_inizio": 1984,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 101 del 7/04/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "328 5397242",
+        "social": "https://www.facebook.com/donnocornici/",
+        "storia": "Laboratorio di cornici, doratura e restauro di cornici d'epoca.",
+        "fonte_info": "https://www.facebook.com/donnocornici/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1799527,
+          40.3613477
+        ]
+      },
+      "properties": {
+        "id": "455774/2024",
+        "ragione_sociale": "Urso Valentina",
+        "insegna": "BAR YVONNE",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Giacomo Leopardi, 92",
+        "settore": "Somministrazione/Ristorazione",
+        "ateco": "56.3",
+        "attivita": "Bar",
+        "anno_inizio": 1977,
+        "riconoscimento": "LOCALE STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "LOCALI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 101 del 7/04/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 398370",
+        "fonte_info": "https://restaurantguru.com/Bar-Jvonne-Lecce"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1777197,
+          40.3431578
+        ]
+      },
+      "properties": {
+        "id": "460552/2024",
+        "ragione_sociale": "L'Escatore di Rizzo Raffaele",
+        "insegna": "L'ESCATORE",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Vittorio Alfieri, 25/27",
+        "settore": "Commercio",
+        "ateco": "47.64.1",
+        "attivita": "Vendita al dettaglio di articoli sportivi",
+        "anno_inizio": 1989,
+        "riconoscimento": "ATTIVITA' STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA'",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 101 del 7/04/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 349292",
+        "fonte_info": "https://www.paginegialle.it/puglia/lecce/abbigliamento_sportivo.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.16389,
+          40.3563547
+        ]
+      },
+      "properties": {
+        "id": "462669/2024",
+        "ragione_sociale": "Ciardo Stella",
+        "insegna": "BOTTEGA CARTAPESTA GALLUCCI-CIARDO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Cerrate Casale, 31",
+        "settore": "Artigianato",
+        "ateco": "17.29",
+        "attivita": "Cartapestaia",
+        "anno_inizio": 1966,
+        "riconoscimento": "BOTTEGA ARTIGIANA STORICA E DI TRADIZIONE",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "BOTTEGHE",
+          "ARTIGIANE STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 101 del 7/04/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 304488",
+        "storia": "Bottega del maestro Carmelo Gallucci, scomparso nel 2021 a 91 anni, figlio di Cesare, allievo di Giuseppe Malecore. L'attività prosegue con Stella Ciardo, prima apprendista e poi socia.",
+        "fonte_info": "https://www.ecclesiacesarina.com/2022/04/16/gallucci-a-lecce-e-la-bottega-dei-miracoli/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.176636,
+          40.3553603
+        ]
+      },
+      "properties": {
+        "id": "468807/2024",
+        "ragione_sociale": "Ottica Angelo Caputi di Caputi Patrizia",
+        "insegna": "OTTICA DI CAPUTI ANGELO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Imperatore Adriano, 6/B",
+        "settore": "Commercio",
+        "ateco": "47.78.2",
+        "attivita": "Commercio al dettaglio di occhiali e materiale per ottica",
+        "anno_inizio": 1979,
+        "riconoscimento": "NEGOZIO STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "NEGOZI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 101 del 7/04/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 305501",
+        "sito": "https://www.otticaangelocaputi.com/",
+        "sito_stato": "non_raggiunto",
+        "fonte_info": "https://www.paginegialle.it/otticaangelocaputi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1705353,
+          40.3528134
+        ]
+      },
+      "properties": {
+        "id": "475262/2024",
+        "ragione_sociale": "Socrate Srl",
+        "insegna": "LIBERRIMA",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Corte dei Cicala, 1",
+        "settore": "Commercio",
+        "ateco": "47.61",
+        "attivita": "Commercio al dettaglio di prodotti editoriali",
+        "anno_inizio": 1993,
+        "riconoscimento": "ATTIVITA' STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA'",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 101 del 7/04/2025",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 242626",
+        "sito": "https://www.liberrima.it/",
+        "sito_stato": "verificato",
+        "storia": "Libreria con enoteca e caffè; è stata la prima in città a dedicare un ampio spazio ai bambini.",
+        "fonte_info": "https://gdoweek.it/?p=3330"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1793637,
+          40.3581907
+        ]
+      },
+      "properties": {
+        "id": "2087/2023",
+        "ragione_sociale": "Casa della chiave dei fratelli Fabio e Marco Ingrosso snc",
+        "insegna": "CASA DELLA CHIAVE",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Piazza Ludovico Ariosto 11",
+        "settore": "Artigianato",
+        "ateco": "95.29.04",
+        "attivita": "Duplicazione/vendita chiavi- riparazione serrature, lucchetti, casseforti - ferramenta",
+        "anno_inizio": 1983,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 138 del 12/04/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 1690971",
+        "sito": "https://www.casadellachiavesnc.com/",
+        "sito_stato": "verificato",
+        "fonte_info": "https://www.reteimprese.it/serrature-sicurezza/lecce/azienda/423611"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1737517,
+          40.3526481
+        ]
+      },
+      "properties": {
+        "id": "2146/2023",
+        "ragione_sociale": "Orologiaio di Musardo Angelo",
+        "insegna": "MUSARDO OROLOGERIA",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Roberto di Biccari 32",
+        "settore": "Artigianato",
+        "ateco": "95.25",
+        "attivita": "Vendita e riparazione orologi",
+        "anno_inizio": 1983,
+        "riconoscimento": "BOTTEGA ARTIGIANA STORICA E DI TRADIZIONE",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "BOTTEGHE",
+          "ARTIGIANE STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 138 del 12/04/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 302963",
+        "fonte_info": "https://www.cylex-italia.it/lecce/riparazione-orologi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1725622,
+          40.3514753
+        ]
+      },
+      "properties": {
+        "id": "2147/2023",
+        "ragione_sociale": "Belle arti Caiulo sas di Caiulo Stefania & C.",
+        "insegna": "GALLERIA BELLE ARTI",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Ascanio Grandi 7/9/11",
+        "settore": "Commercio",
+        "ateco": "47.62.2",
+        "attivita": "Commercio al dettaglio di articoli di cartoleria, colori, pennelli, vernici per quadri, tele",
+        "anno_inizio": 1963,
+        "riconoscimento": "NEGOZIO STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "NEGOZI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 138 del 12/04/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 245807",
+        "storia": "Conosciuta anche come Galleria Belle Arti Caiulo.",
+        "fonte_info": "https://www.arte.it/guida-arte/lecce/in-citta/libreria/galleria-belle-arti-caiulo-3019"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1784053,
+          40.3527194
+        ]
+      },
+      "properties": {
+        "id": "2211/2023",
+        "ragione_sociale": "Dedos srl",
+        "insegna": "WHITE.7 (donna)",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Piazza Mazzini 66",
+        "settore": "Commercio",
+        "ateco": "47.71",
+        "attivita": "Abbigliamento",
+        "anno_inizio": 1982,
+        "riconoscimento": "NEGOZIO STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "NEGOZI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 138 del 12/04/2024",
+        "coordinate_source": "geocoded",
+        "sito": "https://white7.it/",
+        "sito_stato": "verificato",
+        "storia": "Il sito indica l'inizio dell'attività nel 1967.",
+        "fonte_info": "https://white7.it/en/pages/about-us"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1803428,
+          40.3541096
+        ]
+      },
+      "properties": {
+        "id": "2213/2023",
+        "ragione_sociale": "Dosit srl",
+        "insegna": "BLACK.7",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via S. Trinchese 74",
+        "settore": "Commercio",
+        "ateco": "47.71.1",
+        "attivita": "Abbigliamento",
+        "anno_inizio": 1977,
+        "riconoscimento": "NEGOZIO STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "NEGOZI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 138 del 12/04/2024",
+        "coordinate_source": "geocoded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1859323,
+          40.3506734
+        ]
+      },
+      "properties": {
+        "id": "3516/2023",
+        "ragione_sociale": "Modugno D'Ospina Ariano",
+        "insegna": "RE ARTU'",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "V.le Rossini, 126-128",
+        "settore": "Somministrazione/Ristorazione",
+        "ateco": "56.10.11",
+        "attivita": "Pizzeria, paninoteca, rosticceria",
+        "anno_inizio": 1987,
+        "riconoscimento": "ATTIVITA' STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA'",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 138 del 12/04/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "327 6881093",
+        "storia": "Il proprietario Ariano riassume così l'idea del locale: cibo buono e accessibile, senza complicazioni.",
+        "fonte_info": "https://2night.it/04549f-/re-artu.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1593239,
+          40.3731769
+        ]
+      },
+      "properties": {
+        "id": "3773/2023",
+        "ragione_sociale": "Autofficina Gravili di Gravili Gianluca",
+        "insegna": "AUTOFFICINA GRAVILI DI GRAVILI GIANLUCA",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Isarco, 4/A-B",
+        "settore": "Artigianato",
+        "ateco": "45.20.1",
+        "attivita": "Meccatronico",
+        "anno_inizio": 1984,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 138 del 12/04/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 387812",
+        "fonte_info": "https://mektekno.it/province-of-lecce/lecce/graviligianluca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1654104,
+          40.3575342
+        ]
+      },
+      "properties": {
+        "id": "3835/2023",
+        "ragione_sociale": "La Fornarina di Sparapane Daniele",
+        "insegna": "LA FORNARINA",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via B. Casale, 19",
+        "settore": "Artigianato",
+        "ateco": "10.71",
+        "attivita": "Pasticceria",
+        "anno_inizio": 1991,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 138 del 12/04/2024",
+        "coordinate_source": "geocoded",
+        "fonte_info": "https://aziende.virgilio.it/confetteria/lecce-le/fornarina-sparapane-daniele"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1784649,
+          40.3523177
+        ]
+      },
+      "properties": {
+        "id": "3877/2023",
+        "ragione_sociale": "Aresta snc di Giulio e Anna Rosa Aresta",
+        "insegna": "ARESTA",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "via N. Sauro, 32",
+        "settore": "Commercio",
+        "ateco": "47.71.2",
+        "attivita": "Commercio al dettaglio abbigliamento",
+        "anno_inizio": 1966,
+        "riconoscimento": "NEGOZIO STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "NEGOZI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 138 del 12/04/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 242085",
+        "fonte_info": "https://www.paginegialle.it/puglia/lecce/negozi_di_abbigliamento/via-nazario-sauro.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3023897,
+          40.3910331
+        ]
+      },
+      "properties": {
+        "id": "4452/2023",
+        "ragione_sociale": "Nobile Franco",
+        "insegna": "NOBILE FRANCO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Marco Polo",
+        "settore": "Artigianato",
+        "ateco": "56.10.3",
+        "attivita": "Pasticceria Gelateria",
+        "anno_inizio": 1979,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 138 del 12/04/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 650595",
+        "social": "https://www.facebook.com/113124908778403/",
+        "storia": "A San Cataldo, conosciuta come Pasticceria Nobile.",
+        "fonte_info": "https://www.tripadvisor.co.uk/Restaurant_Review-g1179337-d3452856-Reviews-Pasticceria_Nobile-San_Cataldo_Province_of_Lecce_Puglia.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1793037,
+          40.3496994
+        ]
+      },
+      "properties": {
+        "id": "4834/2023",
+        "ragione_sociale": "Pasticceria Franchini srl",
+        "insegna": "PASTICCERIA FRANCHINI",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via San Lazzaro, 36",
+        "settore": "Artigianato",
+        "ateco": "56.10.3",
+        "attivita": "Pasticceria",
+        "anno_inizio": 1963,
+        "riconoscimento": "BOTTEGA ARTIGIANA STORICA E DI TRADIZIONE",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "BOTTEGHE",
+          "ARTIGIANE STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 138 del 12/04/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 343882",
+        "sito": "https://www.pasticceriafranchini.com/website/",
+        "sito_stato": "verificato",
+        "storia": "Pasticceria del maestro Franco Franchini, nel quartiere San Lazzaro.",
+        "fonte_info": "https://www.pasticceriafranchini.com/website/2017/04/19/prova-1/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1805864,
+          40.3486369
+        ]
+      },
+      "properties": {
+        "id": "117981/2024",
+        "ragione_sociale": "Pastificio IN.DEL di Dario Ingrosso & C. Sas",
+        "insegna": "PASTIFICIO TAURINO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Regina Elena, 1 e Via Coppola, 1",
+        "settore": "Artigianato",
+        "ateco": "10.73",
+        "attivita": "Produzione artigianale di pasta fresca e piatti pronti da asporto",
+        "anno_inizio": 1977,
+        "riconoscimento": "BOTTEGA ARTIGIANA STORICA E DI TRADIZIONE",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "BOTTEGHE",
+          "ARTIGIANE STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 268 del 11/09/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 348322",
+        "sito": "https://pastificio-taurino.eatbu.com/",
+        "sito_stato": "verificato",
+        "fonte_info": "https://www.reteimprese.it/paste-alimentari-produzione/lecce/azienda/1373436"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1801075,
+          40.358701
+        ]
+      },
+      "properties": {
+        "id": "240577/2024",
+        "ragione_sociale": "GMG Srls",
+        "insegna": "PASTICCERIA CHANTILLY",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Piazzetta Ludovico Ariosto, 35",
+        "settore": "Artigianato",
+        "ateco": "56.10.3",
+        "attivita": "pasticceria, gelateria, cioccolateria, rosticceria e gastronomia",
+        "anno_inizio": 1977,
+        "riconoscimento": "BOTTEGA ARTIGIANA STORICA E DI TRADIZIONE",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "BOTTEGHE",
+          "ARTIGIANE STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 268 del 11/09/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 458088",
+        "sito": "https://chantillysince1977.it/",
+        "sito_stato": "non_raggiunto",
+        "social": "https://www.facebook.com/Chantillysince1977.it/",
+        "storia": "Dal 2017 la proprietà è di Matteo Spartano, che ha rinnovato la produzione tradizionale.",
+        "fonte_info": "https://www.facebook.com/Chantillysince1977.it/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0900864,
+          40.3190851
+        ]
+      },
+      "properties": {
+        "id": "240578/2024",
+        "ragione_sociale": "Cappa Patrizio",
+        "insegna": "CAPPA PATRIZIO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Postumia, 13",
+        "settore": "Artigianato",
+        "ateco": "47.81",
+        "attivita": "Lavorazioni dolciarie",
+        "anno_inizio": 1986,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 268 del 11/09/2024",
+        "coordinate_source": "geocoded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1805202,
+          40.3615176
+        ]
+      },
+      "properties": {
+        "id": "240602/2024",
+        "ragione_sociale": "Calp Paralumi Rizzello Di Scialo' Giuseppa",
+        "insegna": "CALP PARALUMI RIZZELLO DI SCIALO' GIUSEPPA",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via San Domenico Savio, 12",
+        "settore": "Artigianato",
+        "ateco": "32.99.9",
+        "attivita": "Lavorazione di lumi e paralumi",
+        "anno_inizio": 1982,
+        "riconoscimento": "BOTTEGA ARTIGIANA STORICA E DI TRADIZIONE",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "BOTTEGHE",
+          "ARTIGIANE STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 268 del 11/09/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 397595",
+        "fonte_info": "https://www.reteimprese.it/arredamento/lecce"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1666308,
+          40.3516343
+        ]
+      },
+      "properties": {
+        "id": "253907/2024",
+        "ragione_sociale": "Alberto Guido & Figli Sas di Guido Marcello e Guido Marco",
+        "insegna": "ALBERTO GUIDO & FIGLI 1936",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Libertini, 31",
+        "settore": "Commercio",
+        "ateco": "45.11.01",
+        "attivita": "Vendita al dettaglio ed all'ingrosso di autoveicoli, furgoni, cicli, motocicli, imbarcazioni, motori marini e ricambi.",
+        "anno_inizio": 1936,
+        "riconoscimento": "NEGOZIO STORICO PATRIMONIO DI PUGLIA",
+        "fascia_riconoscimento": "70+",
+        "targa_righe": [
+          "NEGOZIO STORICO",
+          "PATRIMONIO DI PUGLIA"
+        ],
+        "atto_dirigenziale": "A.D. n. 268 del 11/09/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 303848",
+        "sito": "https://albertoguido.com/",
+        "sito_stato": "verificato",
+        "storia": "Nata come piccolo negozio di biciclette; dal 1997 ha affiancato una seconda sede in via Rudiae per scooter e moto.",
+        "fonte_info": "https://www.albertoguidocv2.com/concessionaria/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1697263,
+          40.352571
+        ]
+      },
+      "properties": {
+        "id": "349860/2024",
+        "ragione_sociale": "\"Arte Sacra\" di Riso Claudio",
+        "insegna": "\"ARTE SACRA\" DI RISO CLAUDIO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Corso Vittorio Emanuele, 27",
+        "settore": "Artigianato",
+        "ateco": "15.11",
+        "attivita": "Lavorazione cartapesta",
+        "anno_inizio": 1993,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 268 del 11/09/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 243410",
+        "sito": "https://www.cartapestariso.com/",
+        "sito_stato": "verificato",
+        "storia": "Claudio Riso ha imparato la cartapesta nella bottega del maestro Antonio Malecore.",
+        "fonte_info": "https://www.cartapestariso.com/la-nostra-storia/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1787479,
+          40.3499451
+        ]
+      },
+      "properties": {
+        "id": "359805/2024",
+        "ragione_sociale": "Punto Chiave Snc di Ardito Alessandro e Ardito Francesco & C.",
+        "insegna": "PUNTO CHIAVE SNC DI ARDITO ALESSANDRO E ARDITO FRANCESCO & C.",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via San Lazzaro, 21",
+        "settore": "Artigianato",
+        "ateco": "16.29.4",
+        "attivita": "Laboratorio per realizzazione di cornici",
+        "anno_inizio": 1989,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 268 del 11/09/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "329 1286520",
+        "sito": "https://www.puntochiavelecce.it/",
+        "sito_stato": "verificato",
+        "storia": "Oltre alle cornici, duplica chiavi per casa, auto e moto.",
+        "fonte_info": "https://www.puntochiavelecce.it/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1784478,
+          40.3525155
+        ]
+      },
+      "properties": {
+        "id": "2214/2023",
+        "ragione_sociale": "White.7 srl",
+        "insegna": "WHITE.7 (uomo)",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Nazario Sauro 26",
+        "settore": "Commercio",
+        "ateco": "47.71",
+        "attivita": "Abbigliamento",
+        "anno_inizio": 1973,
+        "riconoscimento": "ATTIVITA' STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA'",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 268 del 11/09/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 247902",
+        "sito": "https://white7.it/",
+        "sito_stato": "verificato",
+        "storia": "Il sito indica l'inizio dell'attività nel 1967.",
+        "fonte_info": "https://white7.it/en/pages/about-us"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3038427,
+          40.3880097
+        ]
+      },
+      "properties": {
+        "id": "2536/2023",
+        "ragione_sociale": "Lido York di Prete Alfredo",
+        "insegna": "LIDO YORK",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Amerigo Vespucci 11",
+        "settore": "Somministrazione/Ristorazione",
+        "ateco": "56.30",
+        "attivita": "Bar Ristorante",
+        "anno_inizio": 1938,
+        "riconoscimento": "LOCALE STORICO PATRIMONIO DI PUGLIA",
+        "fascia_riconoscimento": "70+",
+        "targa_righe": [
+          "LOCALE STORICO",
+          "PATRIMONIO DI PUGLIA"
+        ],
+        "atto_dirigenziale": "A.D. n. 268 del 11/09/2024",
+        "coordinate_source": "geocoded",
+        "telefono": "340 8711158",
+        "sito": "https://www.lidoyork.it/",
+        "sito_stato": "verificato",
+        "social": "https://www.facebook.com/lidoyorksancataldo/",
+        "storia": "Fondato da Alfredo Prete con cabine in legno e una rotonda sul mare; porta il nome del figlio York ed è gestito dalla stessa famiglia da tre generazioni. La famiglia indica il 1933, il registro regionale il 1938.",
+        "fonte_info": "https://www.corrieresalentino.it/2026/06/lido-york-la-storia-di-san-cataldo-che-inizia-con-il-sogno-di-un-uomo-e-unisce-intere-generazioni/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1719868,
+          40.3529023
+        ]
+      },
+      "properties": {
+        "id": "1813/2023",
+        "ragione_sociale": "Lord S.a.s. di Bray Ugo Marco e Roberto &C.",
+        "insegna": "LORD",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Piazza Sant'Oronzo 2",
+        "settore": "Commercio",
+        "ateco": "47.71.10",
+        "attivita": "Abbigliamento al dettaglio",
+        "anno_inizio": 1939,
+        "riconoscimento": "NEGOZIO STORICO PATRIMONIO DI PUGLIA",
+        "fascia_riconoscimento": "70+",
+        "targa_righe": [
+          "NEGOZIO STORICO",
+          "PATRIMONIO DI PUGLIA"
+        ],
+        "atto_dirigenziale": "A.D. n. 130 del 1/06/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 303965",
+        "fonte_info": "https://www.reteimprese.it/abbigliamento/lecce"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1758766,
+          40.3512122
+        ]
+      },
+      "properties": {
+        "id": "318/2023",
+        "ragione_sociale": "Bar Pasticceria di Oronzo De Matteis \"Specialità cotognata Lecce-SE\"",
+        "insegna": "PASTICCERIA COTOGNATA LECCESE",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "V.le Marconi, 51",
+        "settore": "Artigianato",
+        "ateco": "10.7",
+        "attivita": "pasticceria - bar -",
+        "anno_inizio": 1975,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 302800",
+        "sito": "https://cotognataleccese.com/",
+        "sito_stato": "non_raggiunto",
+        "storia": "Oronzo De Matteis è indicato come il primo a produrre la cotognata in grandi quantità e a esportarla.",
+        "fonte_info": "https://2night.it/763011-/pasticcerie-top-lecce-salento.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1728739,
+          40.3541404
+        ]
+      },
+      "properties": {
+        "id": "818/2023",
+        "ragione_sociale": "Profumeria da Salvatore sas di Mariela De Salvatore &C.",
+        "insegna": "PROFUMERIA DE SALVATORE",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Matteotti, 20/A",
+        "settore": "Commercio",
+        "ateco": "47.78.34",
+        "attivita": "Profumeria",
+        "anno_inizio": 1942,
+        "riconoscimento": "NEGOZIO STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "NEGOZI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 303485",
+        "sito": "https://www.profumeriadesalvatore.it/",
+        "sito_stato": "verificato",
+        "social": "https://www.facebook.com/profumeria.desalvatore/",
+        "storia": "Fondata da Carmine De Salvatore, che ottenne la licenza nel 1940 e aprì in via Matteotti nel novembre 1942. È sempre rimasta alla famiglia.",
+        "fonte_info": "http://www.profumeriadesalvatore.it/chi-siamo/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1717979,
+          40.3528399
+        ]
+      },
+      "properties": {
+        "id": "1221/2023",
+        "ragione_sociale": "Campobasso di Angelo Giordano",
+        "insegna": "CAMPOBASSO 1938 DI ANGELO GIORDANO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Augusto Imperatore, 4",
+        "settore": "Commercio",
+        "ateco": "47.71.10",
+        "attivita": "Commercio a dettaglio abbigliamento per adulti",
+        "anno_inizio": 1938,
+        "riconoscimento": "NEGOZIO STORICO PATRIMONIO DI PUGLIA",
+        "fascia_riconoscimento": "70+",
+        "targa_righe": [
+          "NEGOZIO STORICO",
+          "PATRIMONIO DI PUGLIA"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 304001",
+        "storia": "In origine i fratelli Giovanni e Francesco Campobasso avevano cinque negozi tra via Rubichi, via Augusto Imperatore e corso Vittorio Emanuele.",
+        "fonte_info": "https://pugliareview.it/patrimonio-e-tradizione-un-viaggio-a-ritroso-nelleleganza-esclusiva-di-campobasso/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1709105,
+          40.353056
+        ]
+      },
+      "properties": {
+        "id": "1340/2023",
+        "ragione_sociale": "Lazzaretti sas di Luca Domenico Lazzaretti",
+        "insegna": "LAZZARETTI 1922",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via V. Emanuele II, 50",
+        "settore": "Commercio",
+        "ateco": "47.71.1",
+        "attivita": "Commercio al dettaglio abbigliamento e accessori",
+        "anno_inizio": 1922,
+        "riconoscimento": "NEGOZIO STORICO PATRIMONIO DI PUGLIA",
+        "fascia_riconoscimento": "70+",
+        "targa_righe": [
+          "NEGOZIO STORICO",
+          "PATRIMONIO DI PUGLIA"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 309047",
+        "fonte_info": "https://visitlecce.eu/it/luogo/lazzaretti-1922"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1784881,
+          40.3620932
+        ]
+      },
+      "properties": {
+        "id": "2334/2022",
+        "ragione_sociale": "La Puccia di Federica Zecca",
+        "insegna": "LA PUCCIA",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "V.le G. Leopardi, 36",
+        "settore": "Somministrazione/Ristorazione",
+        "ateco": "56.10.11",
+        "attivita": "Rosticceria, pizzeria, preparazione puccia leccese",
+        "anno_inizio": 1982,
+        "riconoscimento": "ATTIVITA' STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA'",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "388 6273218",
+        "storia": "Secondo la famiglia, la puccia leccese nacque per errore a Trepuzzi negli anni '70; nel 1982 Luciano Zecca e Anna Maria Caccetta aprirono il locale di Lecce.",
+        "fonte_info": "https://2night.it/dc92ef-/gli-ulivi-secolari-della-ristorazione-locali-di-lecce-con-una-storia-di-40-anni-piu.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1723915,
+          40.3541733
+        ]
+      },
+      "properties": {
+        "id": "2396/2022",
+        "ragione_sociale": "La Timbrotecnica Romano Vincenzo società cooperativa",
+        "insegna": "TIMBROTECNICA ROMANO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Piazzetta Castromediano, 10",
+        "settore": "Artigianato",
+        "ateco": "32.99.3",
+        "attivita": "Fabbricazione e incisione timbri e targhe",
+        "anno_inizio": 1930,
+        "riconoscimento": "BOTTEGA ARTIGIANA STORICA PATRIMONIO DI PUGLIA",
+        "fascia_riconoscimento": "70+",
+        "targa_righe": [
+          "BOTTEGA STORICA",
+          "PATRIMONIO DI PUGLIA"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 300062",
+        "sito": "https://timbrotecnica.it/",
+        "sito_stato": "verificato",
+        "storia": "Fondata da Vincenzo Romano; il sito indica il 1932, il registro regionale il 1930.",
+        "fonte_info": "https://timbrotecnica.it/timbri-personalizzati-lecce-timbrotecnica-romano/",
+        "nota_indirizzo": "Il sito indica ora viale Japigia 21A: possibile trasferimento."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1777495,
+          40.3431328
+        ]
+      },
+      "properties": {
+        "id": "2590/2022",
+        "ragione_sociale": "Bar Daniel's di Persico Massimo e c. snc",
+        "insegna": "DANIEL'S BAR",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Vittorio Alfieri, 29",
+        "settore": "Somministrazione/Ristorazione",
+        "ateco": "56.3",
+        "attivita": "Bar e caffe'",
+        "anno_inizio": 1972,
+        "riconoscimento": "LOCALE STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "LOCALI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 342581",
+        "fonte_info": "https://restaurantguru.com/DANIELS-BAR-Lecce"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1799999,
+          40.3517547
+        ]
+      },
+      "properties": {
+        "id": "2609/2022",
+        "ragione_sociale": "Torsello Luana",
+        "insegna": "BAR BAMBOO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via M. Schipa, 2",
+        "settore": "Somministrazione/Ristorazione",
+        "ateco": "56.3",
+        "attivita": "Bar",
+        "anno_inizio": 1983,
+        "riconoscimento": "ATTIVITA' STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA'",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "338 1930486",
+        "storia": "Aperto da Tommaso e Luana; secondo 2night nel 1981 (1983 nel registro) e tra i primi a proporre un aperitivo abbondante, antenato dell'apericena.",
+        "fonte_info": "https://2night.it/bamboobar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1663548,
+          40.3572795
+        ]
+      },
+      "properties": {
+        "id": "2669/2022",
+        "ragione_sociale": "Si.Se. Di schipa Serena & C. snc",
+        "insegna": "SI.SE. SCHIPA",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Taranto, 27",
+        "settore": "Artigianato",
+        "ateco": "10.71.1",
+        "attivita": "Panificio",
+        "anno_inizio": 1989,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 303253",
+        "fonte_info": "https://www.misterimprese.it/puglia/lecce/lecce/panetterie/1896049.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1705648,
+          40.3508117
+        ]
+      },
+      "properties": {
+        "id": "2690/2022",
+        "ragione_sociale": "Enoteca Pippi Nocco di Fabio Nocco",
+        "insegna": "ENOTECA PIPPI NOCCO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Palazzo Conti di Lecce, 27",
+        "settore": "Commercio",
+        "ateco": "47.25.00",
+        "attivita": "Commercio al dettaglio di bevande alcoliche e analcoliche",
+        "anno_inizio": 1957,
+        "riconoscimento": "NEGOZIO STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "NEGOZI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 308892",
+        "social": "https://m.facebook.com/pippi.nocco",
+        "fonte_info": "https://www.touringclub.it/destinazioni/lecce/fare/290014-enoteca-pippi-nocco"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1818597,
+          40.3559052
+        ]
+      },
+      "properties": {
+        "id": "2779/2022",
+        "ragione_sociale": "Ciarnò Rossana",
+        "insegna": "LAVANDERIA ARGENTINA",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Del Mare, 7",
+        "settore": "Artigianato",
+        "ateco": "96.01.2",
+        "attivita": "Lavanderia",
+        "anno_inizio": 1966,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 311419",
+        "fonte_info": "https://www.paginegialle.it/lecce-le/lavanderie/lavanderia-argentina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1763866,
+          40.3630173
+        ]
+      },
+      "properties": {
+        "id": "2802/2022",
+        "ragione_sociale": "Corvaglia Simone",
+        "insegna": "CORVAGLIA BARBER SHOP",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Giammatteo, 10/A",
+        "settore": "Artigianato",
+        "ateco": "96.02.01",
+        "attivita": "Barberia",
+        "anno_inizio": 1987,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "329 7465012",
+        "fonte_info": "https://www.cylex-italia.it/lecce/barbiere/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1712387,
+          40.3546841
+        ]
+      },
+      "properties": {
+        "id": "2815/2022",
+        "ragione_sociale": "Di Donfrancesco Mario",
+        "insegna": "STATUARIA ARTE SACRA E RESTAURI - MARIO DI DONFRANCESCO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via F. D'Amelio, n. 1",
+        "settore": "Artigianato",
+        "ateco": "17.11",
+        "attivita": "Cartapestaio-Restauratore",
+        "anno_inizio": 1980,
+        "riconoscimento": "BOTTEGA ARTIGIANA STORICA E DI TRADIZIONE",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "BOTTEGHE",
+          "ARTIGIANE STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 342593",
+        "sito": "https://www.didonfrancesco.it/",
+        "sito_stato": "verificato",
+        "fonte_info": "https://www.infolecce.it/la-cartapesta-leccese/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.173309,
+          40.3535025
+        ]
+      },
+      "properties": {
+        "id": "2816/2022",
+        "ragione_sociale": "Scardia Francesco di Francesca Scardia",
+        "insegna": "SCARDIA GIOIELLI",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via S. Trinchese n. 2",
+        "settore": "Commercio",
+        "ateco": "47.77",
+        "attivita": "Commercio al dettaglio di oggetti preziosi e articoli da regalo",
+        "anno_inizio": 1956,
+        "riconoscimento": "NEGOZIO STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "NEGOZI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 300046",
+        "sito": "http://scardiagioielli.com/",
+        "sito_stato": "verificato",
+        "storia": "Il sito indica l'inizio dell'attività nel 1955.",
+        "fonte_info": "http://scardiagioielli.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1730963,
+          40.3528626
+        ]
+      },
+      "properties": {
+        "id": "3065/2022",
+        "ragione_sociale": "De Iaco & C. srl",
+        "insegna": "CAFFE' ALVINO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "P.zza S. Oronzo, 30",
+        "settore": "Somministrazione/Ristorazione",
+        "ateco": "56.3",
+        "attivita": "Bar gelateria caffetteria pasticceria",
+        "anno_inizio": 1911,
+        "riconoscimento": "LOCALE STORICO PATRIMONIO DI PUGLIA",
+        "fascia_riconoscimento": "70+",
+        "targa_righe": [
+          "LOCALE STORICO",
+          "PATRIMONIO DI PUGLIA"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 246748",
+        "sito": "https://www.catamo.shop/contatti",
+        "sito_stato": "verificato",
+        "storia": "Bar storico di fronte all'anfiteatro romano, rilevato nel 2007 da Antonio Catamo.",
+        "fonte_info": "https://www.catamo.shop/prodotto/PASPAP0087-cotognata"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1734387,
+          40.3614314
+        ]
+      },
+      "properties": {
+        "id": "3160/2022",
+        "ragione_sociale": "Osteria Da Cosimino & Figli sas",
+        "insegna": "OSTERIA DA COSIMINO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Argento, 14",
+        "settore": "Somministrazione/Ristorazione",
+        "ateco": "56.10.11",
+        "attivita": "Osteria",
+        "anno_inizio": 1960,
+        "riconoscimento": "LOCALE STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "LOCALI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 493648",
+        "sito": "https://osteriadacosimino.it/",
+        "sito_stato": "verificato",
+        "fonte_info": "https://restaurantguru.com/Osteria-da-Cosimino-Lecce"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1752151,
+          40.3513728
+        ]
+      },
+      "properties": {
+        "id": "3161/2022",
+        "ragione_sociale": "Centro Liquori di Azzolino Roberto sas",
+        "insegna": "CENTRO LIQUORI DI AZZOLINO ROBERTO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Marconi, 33",
+        "settore": "Commercio",
+        "ateco": "47.24.2",
+        "attivita": "Commercio al dettaglio dolciumi. Liquori",
+        "anno_inizio": 1988,
+        "riconoscimento": "ATTIVITA' STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA'",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 246614",
+        "fonte_info": "https://www.paginegialle.it/lecce-le/liquori/centro-liquori-azzollino-v."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1692394,
+          40.3523218
+        ]
+      },
+      "properties": {
+        "id": "3234/2022",
+        "ragione_sociale": "Leo Vito di Angela Leo",
+        "insegna": "VITO LEO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "VIA Arcivescovo Petronelli, 1",
+        "settore": "Commercio",
+        "ateco": "47.71",
+        "attivita": "Vendita al dettaglio abbiglliamento, accessori, calzature, articoli in pelle",
+        "anno_inizio": 1937,
+        "riconoscimento": "NEGOZIO STORICO PATRIMONIO DI PUGLIA",
+        "fascia_riconoscimento": "70+",
+        "targa_righe": [
+          "NEGOZIO STORICO",
+          "PATRIMONIO DI PUGLIA"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 305985",
+        "storia": "Noto anche per i cappelli da donna.",
+        "fonte_info": "https://www.ricercare-imprese.it/lecce/928613-leo-vito"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1826012,
+          40.3520416
+        ]
+      },
+      "properties": {
+        "id": "3269/2022",
+        "ragione_sociale": "Semina srl",
+        "insegna": "CAFFE' MONDONI DAL 1980",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Novantacinquesimo Reggimento fanteria, 66",
+        "settore": "Somministrazione/Ristorazione",
+        "ateco": "56.3",
+        "attivita": "Bar, pasticceria, rosticceria",
+        "anno_inizio": 1980,
+        "riconoscimento": "ATTIVITA' STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA'",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "380 7839121",
+        "sito": "https://www.caffemondoni.it/",
+        "sito_stato": "non_raggiunto",
+        "fonte_info": "https://mindtrip.ai/restaurant/lecce-puglia/caffe-mondoni/re-27MHSZj8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1697638,
+          40.3503291
+        ]
+      },
+      "properties": {
+        "id": "3297/2022",
+        "ragione_sociale": "Tipografia Scorrano di Scorrano Angelo, Catrina e Luca snc",
+        "insegna": "TIPOGRAFIA SCORRANO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Guglielmo Paladini, 33",
+        "settore": "Artigianato",
+        "ateco": "18.12",
+        "attivita": "Tipografia - legatoria",
+        "anno_inizio": 1886,
+        "riconoscimento": "BOTTEGA ARTIGIANA STORICA PATRIMONIO DI PUGLIA",
+        "fascia_riconoscimento": "70+",
+        "targa_righe": [
+          "BOTTEGA STORICA",
+          "PATRIMONIO DI PUGLIA"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 307546",
+        "storia": "Avviata a Giurdignano nel 1886. Nel 1927 Francesco Scorrano rilevò lo stabilimento e fondò una società con gli operai. È nel Registro delle imprese storiche italiane.",
+        "fonte_info": "https://www.unioncamere.gov.it/imprese-storiche/tipografia-scorrano-di-scorrano-angelo-caterina-e-luca-snc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.175311,
+          40.3454946
+        ]
+      },
+      "properties": {
+        "id": "3514/2022",
+        "ragione_sociale": "Bergamo Savatore",
+        "insegna": "\"LU FURNU TE PETRA\" DI BERGAMO SALVATORE",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via C. Casetti, 9",
+        "settore": "Artigianato",
+        "ateco": "10.71",
+        "attivita": "Panificio",
+        "anno_inizio": 1986,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 348882",
+        "fonte_info": "https://www.paginegialle.it/lecce-le/panetterie/furnu-te-petra-bergamo-s."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1686097,
+          40.3529122
+        ]
+      },
+      "properties": {
+        "id": "3519/2022",
+        "ragione_sociale": "Ottica Adriana srl",
+        "insegna": "OTTICA ADRIANA LECCE",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Palmieri, 17",
+        "settore": "Commercio",
+        "ateco": "47.78.2",
+        "attivita": "Ottica",
+        "anno_inizio": 1979,
+        "riconoscimento": "NEGOZIO STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "NEGOZI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 249558",
+        "fonte_info": "https://www.impresaitalia.info/kk05501320/rucco/lecce.aspx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1731127,
+          40.3525037
+        ]
+      },
+      "properties": {
+        "id": "3533/2022",
+        "ragione_sociale": "Il Forno di Greco Francesco & C. sas",
+        "insegna": "IL FORNAIO",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Piazza S. Oronzo, 23",
+        "settore": "Commercio",
+        "ateco": "47.24.1",
+        "attivita": "Vendita al dettaglio di pane",
+        "anno_inizio": 1987,
+        "riconoscimento": "ATTIVITA' STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA'",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 300064",
+        "sito": "https://www.ilfornaiolecce.it/",
+        "sito_stato": "verificato",
+        "storia": "Usa lievito madre e un forno di pietra alimentato con rami d'ulivo.",
+        "fonte_info": "https://www.ilfornaiolecce.it/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1800739,
+          40.3602315
+        ]
+      },
+      "properties": {
+        "id": "3638/2022",
+        "ragione_sociale": "Ditta Camil di Mastrolia Claudia & Marcello snc",
+        "insegna": "CAMIL",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Torquato Tasso, 35",
+        "settore": "Artigianato",
+        "ateco": "20.42",
+        "attivita": "Lavorazione cosmetici e prodotti chimici per parrucchieri",
+        "anno_inizio": 1959,
+        "riconoscimento": "BOTTEGA ARTIGIANA STORICA E DI TRADIZIONE",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "BOTTEGHE",
+          "ARTIGIANE STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 312009",
+        "fonte_info": "https://www.paginegialle.it/lecce-le/prodotti-per-parrucchieri/camil-mastrolia-c.-m."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1786963,
+          40.3620236
+        ]
+      },
+      "properties": {
+        "id": "3704/2022",
+        "ragione_sociale": "Da.Ri.Pa. Srl",
+        "insegna": "DA.RI.PA. SRL",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "V.le Leopardi, 48",
+        "settore": "Commercio",
+        "ateco": "47.52",
+        "attivita": "Vendita al dettaglio di ceramiche e piastrelle",
+        "anno_inizio": 1988,
+        "riconoscimento": "NEGOZIO STORICO",
+        "fascia_riconoscimento": "40+",
+        "targa_righe": [
+          "NEGOZI",
+          "STORICI"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 390531",
+        "fonte_info": "https://www.paginegialle.it/puglia/lecce/ceramiche/quartiere-centro-storico.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1793165,
+          40.3492741
+        ]
+      },
+      "properties": {
+        "id": "3715/2022",
+        "ragione_sociale": "La Bottega del paralume di Giungato Diana & c. sas",
+        "insegna": "BOTTEGA DEL PARALUME",
+        "provincia": "LECCE",
+        "comune": "Lecce",
+        "cap": "73100",
+        "indirizzo": "Via Ferrante Caracciolo, 2",
+        "settore": "Artigianato",
+        "ateco": "27.4",
+        "attivita": "Confezione paralumi",
+        "anno_inizio": 1965,
+        "riconoscimento": "ATTIVITA' ARTIGIANA STORICA",
+        "fascia_riconoscimento": "30+",
+        "targa_righe": [
+          "ATTIVITA' ARTIGIANE",
+          "STORICHE"
+        ],
+        "atto_dirigenziale": "A.D. n. 97 del 4/05/2023",
+        "coordinate_source": "geocoded",
+        "telefono": "0832 301897",
+        "sito": "https://bottegadelparalume.com/",
+        "sito_stato": "non_raggiunto",
+        "social": "https://www.facebook.com/bottegadelparalume/",
+        "storia": "Il laboratorio si presenta come attivo dal 1955; il registro regionale indica il 1965.",
+        "fonte_info": "https://www.facebook.com/bottegadelparalume/"
+      }
+    }
+  ]
+}

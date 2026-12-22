@@ -1,0 +1,1233 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1555886,
+          40.3982512
+        ]
+      },
+      "properties": {
+        "id": "confiscato-1",
+        "numero": "1",
+        "anbsc_id": "I-LE-8231",
+        "tipologia_bene": "Terreno con fabbricato rurale in Lecce",
+        "categoria_bene": "Fabbricato & Terreno",
+        "categoria_finalita": "Finalità Istituzionali",
+        "indirizzo": "via Masseria Cuti",
+        "comune": "Lecce",
+        "catasto": "C.T. Foglio 137, p.lle 6-7-259-558 (sub 1 e 3)",
+        "consistenza": "Terreno esteso con fabbricato rurale, 29.746 m²",
+        "volturato_comune": "SÌ",
+        "stato_2022": "Assegnato con D.G.C. n. 387 del 23/12/2021 alla Croce Rossa Italiana – Comitato Regionale Puglia (dopo il progetto PON Sicurezza 'Koinè').",
+        "provenienza_documentata": "Angelo Vincenti (boss Sacra Corona Unita)",
+        "contesto_penale": "Confiscato negli anni '90 ad Angelo Vincenti, capo storico della Sacra Corona Unita nell'area Lecce-Surbo, condannato nei maxiprocessi alla SCU per associazione mafiosa (art. 416-bis c.p.), traffici illeciti e come mandante del fallito attentato dinamitardo del gennaio 1992 al treno rapido Lecce-Zurigo. Più che una masseria erano ruderi degli anni '80, già usati per produrre blocchi di calcestruzzo. Un progetto di campo Rom si arenò per l'opposizione di Surbo e con esso andò perso un finanziamento di oltre un milione di euro. Nel 2016 vi aprì un dormitorio per 25 persone senza dimora.",
+        "fonte_cronaca": "La Gazzetta del Mezzogiorno · Il Sole 24 Ore · LeccePrima · TRNews · Quotidiano di Puglia · Relazione Patrimonio Comune di Lecce 2022",
+        "caso_documentato": true,
+        "reati": [
+          {
+            "anno": 1991,
+            "data": "28 febbraio 1991",
+            "legame": "proprietario",
+            "titolo": "Il clan Vincenti e il Comune di Surbo",
+            "testo": "Il Tribunale di Lecce applica ad Angelo Vincenti la sorveglianza speciale antimafia, descrivendo il controllo del clan sulle scelte politiche e amministrative di Surbo.",
+            "esito": "Consiglio comunale di Surbo sciolto per mafia nel 1991; di nuovo nel 2018.",
+            "fonte": "Gazzetta Ufficiale, 2 ottobre 1991",
+            "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.progressivo=0&art.idArticolo=1&art.versione=1&art.codiceRedazionale=091A4360&art.dataPubblicazioneGazzetta=1991-10-02&art.idGruppo=0&art.idSottoArticolo1=10&art.idSottoArticolo=1&art.flagTipoArticolo=1"
+          },
+          {
+            "anno": 1992,
+            "data": "5–6 gennaio 1992 (le fonti divergono)",
+            "legame": "proprietario",
+            "titolo": "Bomba sulla ferrovia al passaggio del Lecce–Zurigo",
+            "testo": "Un ordigno esplode sulla linea presso Surbo poco dopo il passaggio del treno. Vincenti viene arrestato come mandante nel gennaio 1993.",
+            "esito": "Condannato a 22 anni per due attentati dinamitardi, tra cui questo; morto in carcere nel 2004.",
+            "fonte": "Gazzetta Ufficiale n. 126, 1 giugno 2018",
+            "url": "https://www.gazzettaufficiale.it/eli/gu/2018/06/01/126/sg/pdf"
+          },
+          {
+            "anno": 1992,
+            "data": "gennaio 1992 – oggi",
+            "legame": "proprietario",
+            "titolo": "La rivendicazione della Falange Armata",
+            "testo": "L'attentato fu rivendicato dalla sigla Falange Armata. Un esposto del 2023 chiede alla Procura di Milano di chiarirne il movente.",
+            "esito": "Indagine milanese sulla Falange Armata contro ignoti; la pista di Surbo è solo una richiesta dell'esposto.",
+            "fonte": "Corriere della Calabria, 27 novembre 2026",
+            "url": "https://www.corrieredellacalabria.it/2026/11/27/falange-armata-delitto-coniugi-aversa-lamezia-compagno-carcere-riina/"
+          }
+        ],
+        "protocollo_decreto": "32470",
+        "data_decreto": "22/12/1998",
+        "anno_decreto": 1998,
+        "finalita_decreto": "Deposito per attività di protezione civile",
+        "assegnatario": "protezione civile e da individuare con bando (per gestione centro senza fissa dimora)",
+        "utilizzo": "Deposito per attività di protezione civile e centro notturno di accoglienza per persone senza fissa dimora",
+        "provvedimento_assegnazione": "delibera di giunta",
+        "data_documento": "02/10/2013",
+        "numero_protocollo": "776",
+        "note": "Progetto finanziato dal PON Sicurezza per lo Sviluppo Obiettivo Convergenza 2007/2013",
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1592792,
+          40.4802019
+        ]
+      },
+      "properties": {
+        "id": "confiscato-2",
+        "numero": "2",
+        "anbsc_id": null,
+        "tipologia_bene": "Fabbricato, box e terreno agricolo siti in Lecce località Torre Rinalda",
+        "categoria_bene": "Fabbricato & Terreno",
+        "categoria_finalita": "Emergenza Abitativa",
+        "indirizzo": "via Terracina",
+        "comune": "Lecce",
+        "catasto": null,
+        "consistenza": null,
+        "volturato_comune": null,
+        "stato_2022": "Nel 2017 il Comune ne ipotizzava il recupero come sede dei comitati delle marine; non compare negli elenchi comunali Art. 48 del 2021–2022.",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "5729",
+        "data_decreto": "01/12/2009",
+        "anno_decreto": 2009,
+        "finalita_decreto": "Finalità sociali emergenza abitativa",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": "Emergenza abitativa",
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": "Immobile inagibile",
+        "inagibile": true,
+        "coordinate_source": "csv",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1616083,
+          40.3595759
+        ]
+      },
+      "properties": {
+        "id": "confiscato-3",
+        "numero": "3",
+        "anbsc_id": "I-LE-104278",
+        "tipologia_bene": "Fabbricati",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Finalità Istituzionali",
+        "indirizzo": "via vecchia Surbo zona industriale",
+        "comune": "Lecce",
+        "catasto": "Foglio 195, p.lle 233-234-235",
+        "consistenza": "Fabbricati (483 m² catastali) su lotto di 1.532 m²",
+        "volturato_comune": "NO",
+        "stato_2022": "Affidato con contratto di locazione attiva per attività commerciale (canone 331 €/mese reinvestito nel bilancio comunale; Lotto decreto 16/03/2010).",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "56229",
+        "data_decreto": "16/03/2010",
+        "anno_decreto": 2010,
+        "finalita_decreto": "Finalità istituzionali (Deposito o rimessa per automezzi comunali o di società partecipate)",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": "Deposito",
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": "contratto in verifica",
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1668119,
+          40.4161873
+        ]
+      },
+      "properties": {
+        "id": "confiscato-4",
+        "numero": "4",
+        "anbsc_id": "I-LE-104299",
+        "tipologia_bene": "Terreno agricolo sito in Lecce",
+        "categoria_bene": "Terreno",
+        "categoria_finalita": "Finalità Sociali",
+        "indirizzo": "Località Caracci",
+        "comune": "Lecce",
+        "catasto": "Foglio 108, p.lle 28-128-109",
+        "consistenza": "Terreno agricolo, 23.433 m²",
+        "volturato_comune": "SÌ",
+        "stato_2022": "Riqualificato dal Comune di Lecce come area del nuovo Canile Sanitario Comunale in località Caracci-Repelle (Lotto decreto 16/03/2010).",
+        "provenienza_documentata": "Ex deposito Matarrelli (vicino al clan Cerfeda)",
+        "contesto_penale": "Ex deposito di Giuseppe Mauro Matarrelli, condannato per concorso esterno in associazione mafiosa perché ritenuto vicino al clan Cerfeda; alla confisca contribuirono le dichiarazioni del pentito Filippo Cerfeda. L'area fu destinata a scuola comunale di motocross. Nel 2018 fu indicata come sede della nuova Cittadella della Giustizia, stimata 317 milioni di euro a fronte di 70 disponibili: nel 2024 il progetto unitario risultava tramontato. Nota: l'abbinamento a questo bene è dedotto dall'uso motociclistico e dalla posizione, non da un dato catastale.",
+        "fonte_cronaca": "LeccePrima · Quotidiano di Puglia · Leccenews24",
+        "caso_documentato": true,
+        "reati": [
+          {
+            "anno": 2005,
+            "data": "11 febbraio 2005",
+            "legame": "proprietario",
+            "titolo": "Estorsioni sul servizio di rimozione auto",
+            "testo": "La Guardia di Finanza sequestra due aziende ritenute riconducibili a Matarrelli tramite prestanome. Era già stato rinviato a giudizio per presunte estorsioni alla società che gestiva servizi per il Comune, legate alla rimozione forzata dei veicoli.",
+            "esito": "Esito di questo processo non reperito. La condanna per concorso esterno riportata da LeccePrima è un fatto distinto.",
+            "fonte": "Adnkronos, 11 febbraio 2005",
+            "url": "http://www1.adnkronos.com/Archivio/AdnAgenzia/2005/02/11/Cronaca/CRIMINALITA-LECCE-GDF-SEQUESTRA-DUE-DITTE-INTESTATE-A-PRESUNTI-PRESTANOME_144120.php"
+          }
+        ],
+        "protocollo_decreto": "56217",
+        "data_decreto": "16/03/2010",
+        "anno_decreto": 2010,
+        "finalita_decreto": "Finalità sociali realizzazione orto botanico",
+        "assegnatario": "Moto club - scuola avviamento cross enduro",
+        "utilizzo": "Attività sportiva",
+        "provvedimento_assegnazione": "delibera di giunta",
+        "data_documento": "26/06/2015",
+        "numero_protocollo": "480",
+        "note": "solo una piccola porzione del terreno è stata data in concessione",
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1668119,
+          40.4161873
+        ]
+      },
+      "properties": {
+        "id": "confiscato-5",
+        "numero": "5",
+        "anbsc_id": "I-LE-104305",
+        "tipologia_bene": "Terreno agricolo sito in Lecce",
+        "categoria_bene": "Terreno",
+        "categoria_finalita": "Finalità Sociali",
+        "indirizzo": "Località Caracci",
+        "comune": "Lecce",
+        "catasto": "Foglio 108, p.lle 12-97-98-99-100",
+        "consistenza": "Terreno agricolo, 33.797 m²",
+        "volturato_comune": "NO",
+        "stato_2022": "Polo ambientale/orto botanico e rifugio sanitario per cani in località Caracci-Repelle (Lotto decreto 07/02/2007 insieme a via Rupelle).",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "37384",
+        "data_decreto": "07/02/2007",
+        "anno_decreto": 2007,
+        "finalita_decreto": "Finalità sociali realizzazione orto botanico",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": "Rifugio per cani",
+        "provvedimento_assegnazione": "delibera di giunta",
+        "data_documento": "24/05/2007",
+        "numero_protocollo": "354",
+        "note": "pProgetto di riqualificazione dell'area . Progettazione in corso",
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.2168877,
+          40.3757907
+        ]
+      },
+      "properties": {
+        "id": "confiscato-6",
+        "numero": "6",
+        "anbsc_id": "I-LE-180426 / I-LE-180493",
+        "tipologia_bene": "Abitazione stato rustico con terreno di pertinenza in Lecce",
+        "categoria_bene": "Fabbricato & Terreno",
+        "categoria_finalita": "Finalità Sociali",
+        "indirizzo": "vie della Vite 30",
+        "comune": "Lecce",
+        "catasto": "Foglio 179, part. 326 (sub 1-2) e part. 325",
+        "consistenza": "Abitazione allo stato rustico (172 m²) e terreno di 4.904 m² (San Ligorio)",
+        "volturato_comune": "NO",
+        "stato_2022": "Ubicato in località San Ligorio; registrato nella Relazione Patrimonio 2022 come assegnato ERP (Lotto decreto 01/12/2009).",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "5766",
+        "data_decreto": "01/12/2009",
+        "anno_decreto": 2009,
+        "finalita_decreto": "Finalità sociali attività ludico-sportive, ricreative e del tempo libero",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": "Deposito",
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "csv",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1517744,
+          40.3511312
+        ]
+      },
+      "properties": {
+        "id": "confiscato-7",
+        "numero": "7",
+        "anbsc_id": "I-LE-97749 / I-LE-97753",
+        "tipologia_bene": "Abitazione e terreno in Lecce",
+        "categoria_bene": "Fabbricato & Terreno",
+        "categoria_finalita": "Emergenza Abitativa",
+        "indirizzo": "viale Grassi 111/A",
+        "comune": "Lecce",
+        "catasto": "Foglio 238, p.lle 1107-1116",
+        "consistenza": "Abitazione (210 m²) e terreno (86 m²)",
+        "volturato_comune": "SÌ",
+        "stato_2022": "Nella Relazione Patrimonio 2022 risulta oggetto di formale richiesta di utilizzo istituzionale da parte del Comando della Guardia di Finanza.",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "30197",
+        "data_decreto": "19/10/2006",
+        "anno_decreto": 2006,
+        "finalita_decreto": "Finalità sociali case parcheggio per le emergenze abitative",
+        "assegnatario": "Croce rossa italiana",
+        "utilizzo": "Croce rossa italiana comitato provinciale di Lecce",
+        "provvedimento_assegnazione": "delibera di giunta",
+        "data_documento": "21/11/2014",
+        "numero_protocollo": "892",
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "csv",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1510882,
+          40.3497999
+        ]
+      },
+      "properties": {
+        "id": "confiscato-8",
+        "numero": "8",
+        "anbsc_id": "I-LE-11898",
+        "tipologia_bene": "Abitazione in Lecce",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Emergenza Abitativa",
+        "indirizzo": "via Pasteur 8",
+        "comune": "Lecce",
+        "catasto": "Foglio 227, part. 761, sub 45 (cat. A/3)",
+        "consistenza": "Appartamento, 87 m² (stesso fabbricato del box Bene #9)",
+        "volturato_comune": "NO",
+        "stato_2022": "Assegnato ERP (edilizia residenziale pubblica per emergenza abitativa).",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "862",
+        "data_decreto": "15/1/2013",
+        "anno_decreto": 2013,
+        "finalita_decreto": "Finalità sociali",
+        "assegnatario": "Soggetto privato",
+        "utilizzo": "Emergenza abitativa",
+        "provvedimento_assegnazione": "determina dirigenziale",
+        "data_documento": "22/07/2014",
+        "numero_protocollo": "1744",
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1510882,
+          40.3497999
+        ]
+      },
+      "properties": {
+        "id": "confiscato-9",
+        "numero": "9",
+        "anbsc_id": "I-LE-91226",
+        "tipologia_bene": "Box in Lecce",
+        "categoria_bene": "Box / Deposito",
+        "categoria_finalita": "Finalità Istituzionali",
+        "indirizzo": "via Pasteur 8",
+        "comune": "Lecce",
+        "catasto": "Foglio 227, part. 761, sub 81 (cat. C/6)",
+        "consistenza": "Autorimessa / box, 17 m² (pertinenza nello stesso stabile del Bene #8)",
+        "volturato_comune": "NO",
+        "stato_2022": "Assegnato ERP / deposito comunale.",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "648",
+        "data_decreto": "05/09/2009",
+        "anno_decreto": 2009,
+        "finalita_decreto": "Finalità istituzionali deposito comunale",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": null,
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1684958,
+          40.3680479
+        ]
+      },
+      "properties": {
+        "id": "confiscato-10",
+        "numero": "10",
+        "anbsc_id": "I-LE-77589",
+        "tipologia_bene": "Abitazione in Lecce",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Emergenza Abitativa",
+        "indirizzo": "via De Marco 2",
+        "comune": "Lecce",
+        "catasto": "Foglio 196, part. 1214 (cat. A/2)",
+        "consistenza": "Abitazione signorile/civile, 172 m²",
+        "volturato_comune": "NO",
+        "stato_2022": "Assegnata ERP per emergenza abitativa.",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "2823",
+        "data_decreto": "19/02/2010",
+        "anno_decreto": 2010,
+        "finalita_decreto": "Finalità sociali",
+        "assegnatario": "Soggetto privato",
+        "utilizzo": "Emergenza abitativa",
+        "provvedimento_assegnazione": "delibera di giunta",
+        "data_documento": "13/05/2013",
+        "numero_protocollo": "386",
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.19945,
+          40.4626389
+        ]
+      },
+      "properties": {
+        "id": "confiscato-11",
+        "numero": "11",
+        "anbsc_id": "I-LE-11887",
+        "tipologia_bene": "Unità immobiliare torre chianca",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Finalità Istituzionali",
+        "indirizzo": "via Caprera 9/B",
+        "comune": "Lecce",
+        "catasto": "Foglio 46, part. 1866 (cat. A/3)",
+        "consistenza": "Abitazione a Torre Chianca, 91 m²",
+        "volturato_comune": "SÌ",
+        "stato_2022": "Segnalato come INAGIBILE nella Relazione sul Patrimonio Immobiliare 2022 del Comune di Lecce (p. 12).",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "34295",
+        "data_decreto": "16/10/2002",
+        "anno_decreto": 2002,
+        "finalita_decreto": "Finalità istituzionali (attività di pronto soccorso estivo)",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": null,
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": "Richiesta chiarimenti Demanio",
+        "inagibile": true,
+        "coordinate_source": "approximate",
+        "nota_posizione": "Via Caprera non localizzata: il segnaposto indica il centro di Torre Chianca."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1934881,
+          40.4618664
+        ]
+      },
+      "properties": {
+        "id": "confiscato-12",
+        "numero": "12",
+        "anbsc_id": "I-LE-203149",
+        "tipologia_bene": "villetta in torre chianca",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Emergenza Abitativa",
+        "indirizzo": "vie dell'Olmo 14",
+        "comune": "Lecce",
+        "catasto": "Foglio 45, part. 377 (cat. A/7)",
+        "consistenza": "Villino piano terra (108 m²) in lotto di 606 m²",
+        "volturato_comune": "NO",
+        "stato_2022": "Segnalato 'Immobile inagibile' nel dataset storico, risulta poi 'assegnato ERP' nella Relazione Patrimonio 2022 (p. 13).",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "51667",
+        "data_decreto": "01/12/2009",
+        "anno_decreto": 2009,
+        "finalita_decreto": "Finalità sociali per le emergenze abitative",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": null,
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": "Immobile inagibile",
+        "inagibile": true,
+        "coordinate_source": "csv",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1575138,
+          40.3758251
+        ]
+      },
+      "properties": {
+        "id": "confiscato-13",
+        "numero": "13",
+        "anbsc_id": "I-LE-162304",
+        "tipologia_bene": "villetta in Lecce",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Finalità Sociali",
+        "indirizzo": "via Melica 4",
+        "comune": "Lecce",
+        "catasto": "Foglio 175, part. 440",
+        "consistenza": "Villa in lotto di 1.280 m² (zona Borgo San Nicola)",
+        "volturato_comune": "NO",
+        "stato_2022": "Finanziata con oltre 232.000 € (PNRR 'Housing First' M5C2 1.3.1 / fondi comunali) come casa per l'autonomia e l'inclusione lavorativa di persone con disabilità (aprile 2026).",
+        "provenienza_documentata": "Filippo Cerfeda (ex boss Sacra Corona Unita)",
+        "contesto_penale": "Villa appartenuta all'ex boss della Sacra Corona Unita Filippo Cerfeda (catturato ad Amsterdam nel marzo 2003 e poi collaboratore di giustizia; perseguito per associazione mafiosa ex art. 416-bis c.p., narcotraffico internazionale, omicidi, estorsioni, usura e contrabbando). Dopo aver subito un raid vandalico e un furto di materiali edili durante i lavori, è destinata a casa per l'autonomia delle persone con disabilità. Nel 2013 i giudici avevano proposto i terreni confiscati a Cerfeda vicino al carcere come sede della Cittadella della Giustizia.",
+        "fonte_cronaca": "Corriere Salentino (28/04/2026) · La Gazzetta del Mezzogiorno · Polizia di Stato · TRNews (02/10/2013)",
+        "caso_documentato": true,
+        "reati": [
+          {
+            "anno": 2001,
+            "data": "24 agosto 2001",
+            "legame": "proprietario",
+            "titolo": "Duplice omicidio di due ventenni a Surbo",
+            "testo": "Due giovani vengono uccisi in auto a colpi di kalashnikov e mitra. Uno era il bersaglio per una parentela con un rivale; l'altro, incensurato, era solo un suo amico.",
+            "esito": "Cerfeda, indicato tra i mandanti, condannato in sede civile nel 2015 a risarcire 460.000 € ai genitori di una vittima.",
+            "fonte": "Corriere Salentino, settembre 2015",
+            "url": "https://www.corrieresalentino.it/2015/09/delitto-di-mafia-nuova-condanna-per-filippo-cerfeda-storico-capo-della-scu-leccese/"
+          },
+          {
+            "anno": 2002,
+            "data": "febbraio 2002",
+            "legame": "proprietario",
+            "titolo": "Omicidio di due narcotrafficanti presso Utrecht",
+            "testo": "Due trafficanti brasiliani vengono uccisi in Olanda durante una falsa compravendita di 20 kg di cocaina organizzata da Cerfeda.",
+            "esito": "Cerfeda condannato come mandante a 5 anni (novembre 2015, primo grado, con riconoscimento della collaborazione). Esito dell'appello non verificato.",
+            "fonte": "Corriere Salentino, febbraio 2016",
+            "url": "https://www.corrieresalentino.it/2016/02/omicidi-in-olanda-per-il-gup-esecuzioni-compiute-da-unorganizzazione-senza-scrupoli/"
+          },
+          {
+            "anno": 2003,
+            "data": "marzo 2003",
+            "legame": "proprietario",
+            "titolo": "Cattura ad Amsterdam",
+            "testo": "Latitante dal 2001, Cerfeda viene arrestato con l'accusa di associazione mafiosa, traffico di droga e omicidi.",
+            "esito": "Estradato in Italia.",
+            "fonte": "Polizia di Stato",
+            "url": "https://www.poliziadistato.it/articolo/mafia--latitante-scu-arrestato-ad-amsterdam"
+          },
+          {
+            "anno": 2003,
+            "data": "agosto 2003",
+            "legame": "proprietario",
+            "titolo": "Il boss collabora e confessa 15 omicidi",
+            "testo": "Cerfeda diventa collaboratore di giustizia e consegna agli inquirenti un diario scritto di suo pugno.",
+            "esito": "Oltre cento arresti nel Leccese, secondo la Commissione parlamentare antimafia.",
+            "fonte": "Quotidiano di Puglia",
+            "url": "https://www.quotidianodipuglia.it/lecce/lecce_tar_lazio_riammette_protezione_pentito_filippo_cerfeda_ministero_interno_aveva_negato-6714905.html"
+          }
+        ],
+        "protocollo_decreto": "2058",
+        "data_decreto": "18/06/2009",
+        "anno_decreto": 2009,
+        "finalita_decreto": "Finalità sociali",
+        "assegnatario": "Cooperativa città nuova e cooperativa panorama 98",
+        "utilizzo": "Case famiglia per minori",
+        "provvedimento_assegnazione": "determina dirigenziale",
+        "data_documento": "28/01/2013",
+        "numero_protocollo": "275",
+        "note": "Progetto finanziato dalla Regione Puglia Programma Libera il Bene",
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.28935,
+          40.38118
+        ]
+      },
+      "properties": {
+        "id": "confiscato-14",
+        "numero": "14",
+        "anbsc_id": "I-LE-224309",
+        "tipologia_bene": "Terreno agricolo sito in Lecce",
+        "categoria_bene": "Terreno",
+        "categoria_finalita": "Finalità Istituzionali",
+        "indirizzo": "Località Cucchiari",
+        "comune": "Lecce",
+        "catasto": "Foglio 185, part. 213",
+        "consistenza": "Terreno agricolo costiero, 750 m²",
+        "volturato_comune": "NO",
+        "stato_2022": "Integrato come area esterna attrezzata nel progetto PON Legalità 2014–2021 'Faro di Comunità'.",
+        "provenienza_documentata": "Sacra Corona Unita (litorale San Cataldo)",
+        "contesto_penale": "Terreno costiero confiscato alla Sacra Corona Unita e accorpato al progetto PON Legalità 2014-2020 'Faro di Comunità' insieme al compendio di via Recanati per la rigenerazione antimafia delle marine.",
+        "fonte_cronaca": "Comune di Lecce (Amministrazione Trasparente · PON Legalità)",
+        "caso_documentato": true,
+        "reati": [],
+        "protocollo_decreto": "12777",
+        "data_decreto": "02/07/2012",
+        "anno_decreto": 2012,
+        "finalita_decreto": "Finalità istituzionali",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": null,
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "approximate",
+        "nota_posizione": "Il segnaposto è accanto al bene #18: secondo il Comune il terreno è a pochi metri."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1997859,
+          40.4657804
+        ]
+      },
+      "properties": {
+        "id": "confiscato-15",
+        "numero": "15",
+        "anbsc_id": "I-LE-121316",
+        "tipologia_bene": "Villetta torre chianca",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Emergenza Abitativa",
+        "indirizzo": "via delle Palme 5",
+        "comune": "Lecce",
+        "catasto": "Foglio 46, part. 1294 (cat. A/3)",
+        "consistenza": "Villetta (124 m²) in lotto di 315 m² a Torre Chianca",
+        "volturato_comune": "NO",
+        "stato_2022": "Assegnata ERP a tre nuclei familiari in emergenza abitativa (determine nn. 129, 133 e 147).",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "643",
+        "data_decreto": "25/01/2008",
+        "anno_decreto": 2008,
+        "finalita_decreto": "Finalità sociali per le emergenze abitative",
+        "assegnatario": "Soggetto privato",
+        "utilizzo": "Emergenza abitativa",
+        "provvedimento_assegnazione": "determina dirigenziale",
+        "data_documento": null,
+        "numero_protocollo": "129",
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "csv",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1997859,
+          40.4657804
+        ]
+      },
+      "properties": {
+        "id": "confiscato-16",
+        "numero": "15",
+        "anbsc_id": "I-LE-121316",
+        "tipologia_bene": "Villetta torre chianca",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Emergenza Abitativa",
+        "indirizzo": "via delle Palme 5",
+        "comune": "Lecce",
+        "catasto": "Foglio 46, part. 1294 (cat. A/3)",
+        "consistenza": "Villetta (124 m²) in lotto di 315 m² a Torre Chianca",
+        "volturato_comune": "NO",
+        "stato_2022": "Assegnata ERP a tre nuclei familiari in emergenza abitativa (determine nn. 129, 133 e 147).",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "643",
+        "data_decreto": "25/01/2008",
+        "anno_decreto": 2008,
+        "finalita_decreto": "Finalità sociali per le emergenze abitative",
+        "assegnatario": "Soggetto privato",
+        "utilizzo": "Emergenza abitativa",
+        "provvedimento_assegnazione": "determina dirigenziale",
+        "data_documento": null,
+        "numero_protocollo": "133",
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "csv",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1997859,
+          40.4657804
+        ]
+      },
+      "properties": {
+        "id": "confiscato-17",
+        "numero": "15",
+        "anbsc_id": "I-LE-121316",
+        "tipologia_bene": "Villetta torre chianca",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Emergenza Abitativa",
+        "indirizzo": "via delle Palme 5",
+        "comune": "Lecce",
+        "catasto": "Foglio 46, part. 1294 (cat. A/3)",
+        "consistenza": "Villetta (124 m²) in lotto di 315 m² a Torre Chianca",
+        "volturato_comune": "NO",
+        "stato_2022": "Assegnata ERP a tre nuclei familiari in emergenza abitativa (determine nn. 129, 133 e 147).",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "643",
+        "data_decreto": "25/01/2008",
+        "anno_decreto": 2008,
+        "finalita_decreto": "Finalità sociali per le emergenze abitative",
+        "assegnatario": "Soggetto privato",
+        "utilizzo": "Emergenza abitativa",
+        "provvedimento_assegnazione": "determina dirigenziale",
+        "data_documento": null,
+        "numero_protocollo": "147",
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "csv",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1612694,
+          40.3589351
+        ]
+      },
+      "properties": {
+        "id": "confiscato-18",
+        "numero": "16",
+        "anbsc_id": "I-LE-67606",
+        "tipologia_bene": "Appartamento in Lecce",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Emergenza Abitativa",
+        "indirizzo": "via Taranto 92",
+        "comune": "Lecce",
+        "catasto": "Foglio 211, part. 6, sub 53 (cat. A/3)",
+        "consistenza": "Appartamento 3° piano, 111 m²",
+        "volturato_comune": "SÌ",
+        "stato_2022": "Assegnata ERP per emergenza abitativa.",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "27171",
+        "data_decreto": "06/10/2006",
+        "anno_decreto": 2006,
+        "finalita_decreto": "Finalità sociali case parcheggio per le emergenze abitative",
+        "assegnatario": "Soggetto privato",
+        "utilizzo": "Emergenza abitativa",
+        "provvedimento_assegnazione": "determina dirigenziale",
+        "data_documento": "15/04/2008",
+        "numero_protocollo": "873",
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "csv",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1668368,
+          40.3708121
+        ]
+      },
+      "properties": {
+        "id": "confiscato-19",
+        "numero": "17",
+        "anbsc_id": "I-LE-250581",
+        "tipologia_bene": "Appartamento in Lecce",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Finalità Sociali",
+        "indirizzo": "via Carella 15",
+        "comune": "Lecce",
+        "catasto": "Foglio 196, part. 56, sub 2",
+        "consistenza": "Abitazione, 75 m²",
+        "volturato_comune": "NO",
+        "stato_2022": "Assegnata ERP per scopi sociali.",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "41504",
+        "data_decreto": "06/11/2015",
+        "anno_decreto": 2015,
+        "finalita_decreto": "Finalità sociali",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": null,
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.2889962,
+          40.3811562
+        ]
+      },
+      "properties": {
+        "id": "confiscato-20",
+        "numero": "18",
+        "anbsc_id": "I-LE-224294",
+        "tipologia_bene": "Appartamento a san cataldo",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Finalità Sociali",
+        "indirizzo": "via Recanati 35",
+        "comune": "Lecce",
+        "catasto": "Foglio 167, part. 331 (cat. A/4)",
+        "consistenza": "Abitazione piano terra (118 m²) in lotto di 544 m²",
+        "volturato_comune": "NO",
+        "stato_2022": "Riqualificata con fondi PON Legalità 2014–2021 per il centro civico e sportivo 'Faro di Comunità' a San Cataldo.",
+        "provenienza_documentata": "Sacra Corona Unita (con demolizione abusi edilizi)",
+        "contesto_penale": "Immobile costiero a San Cataldo confiscato alla Sacra Corona Unita: era composto da tre corpi di fabbrica, due dei quali costruiti abusivamente e demoliti dal Comune di Lecce nell'ambito del progetto PON Legalità 2014-2020 'Faro di Comunità'. Oggi ospita un centro giovanile e di sport acquatici; nel novembre 2026 i gestori si sono candidati a un bando da circa 400.000 euro, anche per un laboratorio che trasforma vecchie vele in borse e zaini.",
+        "fonte_cronaca": "Comune di Lecce · PON Legalità 2014-2020 · Corriere Salentino (07/11/2026)",
+        "caso_documentato": true,
+        "reati": [
+          {
+            "anno": null,
+            "data": "Prima della confisca",
+            "legame": "immobile",
+            "titolo": "Probabile deposito di sigarette di contrabbando e droga",
+            "testo": "Secondo LeccePrima l'edificio era con molta probabilità usato dal clan per nascondere sigarette di contrabbando e droga.",
+            "esito": "Ricostruzione giornalistica; nessuna sentenza reperita. L'articolo indica il civico 6, il dataset il 35.",
+            "fonte": "LeccePrima, novembre 2020",
+            "url": "https://www.lecceprima.it/attualita/definitivo-progetto-faro-comunita-bene-confiscato-san-cataldo-lecce.html"
+          }
+        ],
+        "protocollo_decreto": null,
+        "data_decreto": null,
+        "anno_decreto": null,
+        "finalita_decreto": "Finalità sociali",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": null,
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "csv",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.2074658,
+          40.4052632
+        ]
+      },
+      "properties": {
+        "id": "confiscato-21",
+        "numero": "19",
+        "anbsc_id": "I-LE-9837-S / I-LE-318768 / I-LE-318767",
+        "tipologia_bene": "Appartamento in Lecce",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Finalità Sociali",
+        "indirizzo": "via Delle Acacie",
+        "comune": "Lecce",
+        "catasto": "Foglio 126, p.lle 185 (cat. A/3), 44 e 74",
+        "consistenza": "Abitazione piano terra (97 m²) e terreni pertinenziali (657 m² + 230 m²)",
+        "volturato_comune": "NO",
+        "stato_2022": "Acquisito al patrimonio comunale con decreto del 14/11/2017.",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "52400",
+        "data_decreto": "14/11/2017",
+        "anno_decreto": 2017,
+        "finalita_decreto": "Finalità sociali",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": null,
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1141513,
+          40.5018779
+        ]
+      },
+      "properties": {
+        "id": "confiscato-22",
+        "numero": "20",
+        "anbsc_id": null,
+        "tipologia_bene": "Appartamento in Lecce",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Finalità Sociali",
+        "indirizzo": "via Della Muggine (già via Dello Sgombro) 6-3",
+        "comune": "Lecce",
+        "catasto": null,
+        "consistenza": null,
+        "volturato_comune": null,
+        "stato_2022": "Ubicato nella marina di Casalabate (frazione di Lecce all'epoca del decreto 10/10/2006, passata nel maggio 2012 ai comuni di Squinzano e Trepuzzi).",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "155",
+        "data_decreto": "10/10/2006",
+        "anno_decreto": 2006,
+        "finalita_decreto": "Finalità sociali",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": null,
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1687866,
+          40.3490753
+        ]
+      },
+      "properties": {
+        "id": "confiscato-23",
+        "numero": "21",
+        "anbsc_id": "I-LE-224304",
+        "tipologia_bene": "Appartamento in Lecce",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Finalità Sociali",
+        "indirizzo": "Via B. Cairoli 1",
+        "comune": "Lecce",
+        "catasto": "Foglio 259, part. 1107, sub 1 (cat. C/1)",
+        "consistenza": "Locale commerciale piano strada, 46 m²",
+        "volturato_comune": "NO",
+        "stato_2022": "Locale commerciale (cat. C/1) nel patrimonio indisponibile comunale per usi sociali/istituzionali.",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "21899",
+        "data_decreto": "23/9/2013",
+        "anno_decreto": 2013,
+        "finalita_decreto": "Finalità sociali",
+        "assegnatario": "Comune di lecce",
+        "utilizzo": null,
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1029306,
+          40.4013399
+        ]
+      },
+      "properties": {
+        "id": "confiscato-24",
+        "numero": "22",
+        "anbsc_id": null,
+        "tipologia_bene": "Appartamento in Lecce",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Finalità Sociali",
+        "indirizzo": "Via Surbo",
+        "comune": "Lecce",
+        "catasto": null,
+        "consistenza": null,
+        "volturato_comune": null,
+        "stato_2022": "Acquisito con decreto del 16/03/2010 (stesso lotto temporale dei beni #3 via Vecchia Surbo e #4 Località Caracci).",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "146",
+        "data_decreto": "16/3/2010",
+        "anno_decreto": 2010,
+        "finalita_decreto": "Finalità sociali",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": null,
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1668119,
+          40.4161873
+        ]
+      },
+      "properties": {
+        "id": "confiscato-25",
+        "numero": "23",
+        "anbsc_id": null,
+        "tipologia_bene": "Terreno sito in Lecce",
+        "categoria_bene": "Terreno",
+        "categoria_finalita": "Finalità Sociali",
+        "indirizzo": "via Rupelle",
+        "comune": "Lecce",
+        "catasto": null,
+        "consistenza": null,
+        "volturato_comune": null,
+        "stato_2022": "Acquisito con decreto del 07/02/2007 nell'area rurale Caracci-Repelle (stesso lotto temporale del Bene #5).",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "47",
+        "data_decreto": "7/2/2007",
+        "anno_decreto": 2007,
+        "finalita_decreto": "Finalità Sociali",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": null,
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1793376,
+          40.3402681
+        ]
+      },
+      "properties": {
+        "id": "confiscato-26",
+        "numero": "24",
+        "anbsc_id": null,
+        "tipologia_bene": "Appartamento in Lecce",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Finalità Sociali",
+        "indirizzo": "via Ambalagi 54",
+        "comune": "Lecce",
+        "catasto": null,
+        "consistenza": null,
+        "volturato_comune": null,
+        "stato_2022": "Acquisito con decreto prot. 47747 del 17/10/2017 (stesso lotto di confisca del Bene #25 in via Diaz 48, prot. 47757).",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "47747",
+        "data_decreto": "17/10/2017",
+        "anno_decreto": 2017,
+        "finalita_decreto": "Finalità Sociali",
+        "assegnatario": "Comune di Lecce",
+        "utilizzo": null,
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": null,
+        "inagibile": false,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1624875,
+          40.3488733
+        ]
+      },
+      "properties": {
+        "id": "confiscato-27",
+        "numero": "25",
+        "anbsc_id": "I-LE-317963",
+        "tipologia_bene": "Appartamento in Lecce",
+        "categoria_bene": "Residenziale / Unità",
+        "categoria_finalita": "Finalità Sociali",
+        "indirizzo": "Via Diaz 48",
+        "comune": "Lecce",
+        "catasto": "Foglio 259, part. 2783, sub 2",
+        "consistenza": "Abitazione, 52 m²",
+        "volturato_comune": "NO",
+        "stato_2022": "Segnalato come INAGIBILE nella Relazione sul Patrimonio Immobiliare 2022 del Comune di Lecce (p. 13; stesso lotto del 17/10/2017 di via Amba Alagi 54).",
+        "provenienza_documentata": null,
+        "contesto_penale": null,
+        "fonte_cronaca": null,
+        "caso_documentato": false,
+        "reati": [],
+        "protocollo_decreto": "47757",
+        "data_decreto": "17/10/2017",
+        "anno_decreto": 2017,
+        "finalita_decreto": "Finalità Sociali",
+        "assegnatario": "Comune di lecce",
+        "utilizzo": null,
+        "provvedimento_assegnazione": null,
+        "data_documento": null,
+        "numero_protocollo": null,
+        "note": null,
+        "inagibile": true,
+        "coordinate_source": "geocoded",
+        "nota_posizione": null
+      }
+    }
+  ]
+}

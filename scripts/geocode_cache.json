@@ -1,0 +1,427 @@
+{
+  "Via Masseria Cuti || Lecce": {
+    "lat": 40.3819887,
+    "lon": 18.2750554,
+    "source": "photon (Via della Masseria Lamia, Lecce)"
+  },
+  "Via Vecchia Surbo || Lecce": {
+    "lat": 40.3595759,
+    "lon": 18.1616083,
+    "source": "arcgis:StreetName:100 (Via Vecchia Surbo, 73100, Lecce)"
+  },
+  "Via Caracci || Lecce": {
+    "lat": 40.3549471,
+    "lon": 18.1475042,
+    "source": "arcgis:StreetName:97.16 (Via Antonio Caraccio, 73100, Lecce)"
+  },
+  "via Pasteur 8 || Lecce": {
+    "lat": 40.3497999,
+    "lon": 18.1510882,
+    "source": "arcgis:StreetName:98.91 (Via Luigi Pasteur, 73100, Lecce)"
+  },
+  "via De Marco 2 || Lecce": {
+    "lat": 40.3680479,
+    "lon": 18.1684958,
+    "source": "arcgis:PointAddress:100 (Via Carlo De Marco 2, 73100, Lecce)"
+  },
+  "via Melica 4 || Lecce": {
+    "lat": 40.3758251,
+    "lon": 18.1575138,
+    "source": "arcgis:StreetAddressExt:98.9 (Via Augusto Melica 4, 73100, Lecce)"
+  },
+  "Strada Comunale Cucchiari || Lecce": {
+    "lat": 40.4924988,
+    "lon": 18.12187,
+    "source": "arcgis:StreetName:80.89 (Via della Cucchia, 73019, Trepuzzi, Lecce)"
+  },
+  "via Carella 15 || Lecce": {
+    "lat": 40.3708121,
+    "lon": 18.1668368,
+    "source": "arcgis:PointAddress:100 (Via Domenico Antonio Carella 15, 73100, Lecce)"
+  },
+  "via Delle Acacie || Lecce": {
+    "lat": 40.4052632,
+    "lon": 18.2074658,
+    "source": "arcgis:StreetName:100 (Via delle Acacie, 73100, Lecce)"
+  },
+  "via Della Muggine (già via Dello Sgombro) 6-3 || Lecce": {
+    "lat": 40.5018779,
+    "lon": 18.1141513,
+    "source": "arcgis:PointAddress:97.65 (Via del Muggine 6, 73018, Squinzano, Lecce)"
+  },
+  "Via B. Cairoli 1 || Lecce": {
+    "lat": 40.3490753,
+    "lon": 18.1687866,
+    "source": "arcgis:PointAddress:100 (Via Benedetto Cairoli 1, 73100, Lecce)"
+  },
+  "Via Surbo || Lecce": {
+    "lat": 40.4013399,
+    "lon": 18.1029306,
+    "source": "arcgis:StreetName:100 (Via Surbo, 73100, Lecce)"
+  },
+  "via Rupelle || Lecce": {
+    "lat": 40.3651144,
+    "lon": 18.2089177,
+    "source": "photon (Stadio Ettore Giardiniero - Via del Mare, Piazzale Attilio Adamo, Lecce)"
+  },
+  "via Ambalagi 54 || Lecce": {
+    "lat": 40.3593536,
+    "lon": 18.1754865,
+    "source": "photon (Via di Pettorano, 54, Lecce)"
+  },
+  "Via Diaz 48 || Lecce": {
+    "lat": 40.3488733,
+    "lon": 18.1624875,
+    "source": "arcgis:PointAddress:100 (Via Armando Diaz 48, 73100, Lecce)"
+  },
+  "PIAZZA CONGEDO 9 || Lecce": {
+    "lat": 40.3488096,
+    "lon": 18.180196,
+    "source": "arcgis:PointAddress:98.34 (Piazzetta Girolamo Congedo 9, 73100, Lecce)"
+  },
+  "via DUCA D'AOSTA 86 || Lecce": {
+    "lat": 40.3565283,
+    "lon": 18.1798642,
+    "source": "arcgis:PointAddress:100 (Via Duca d'Aosta 86, 73100, Lecce)"
+  },
+  "PIAZZALE ORONZO MASSARI SNC || Lecce": {
+    "lat": 40.3460189,
+    "lon": 18.1659492,
+    "source": "arcgis:StreetName:100 (Piazzale Oronzo Massari, 73100, Lecce)"
+  },
+  "VIA OTRANTO 31 || Lecce": {
+    "lat": 40.3495135,
+    "lon": 18.1631911,
+    "source": "arcgis:PointAddress:100 (Via Martiri d'Otranto 31, 73100, Lecce)"
+  },
+  "VIA VECCHIA FRIGOLE 22/A || Lecce": {
+    "lat": 40.3632723,
+    "lon": 18.1785324,
+    "source": "arcgis:PointAddress:100 (Via Vecchia Frigole 22, 73100, Lecce)"
+  },
+  "VIA MATTEOTTI 31 || Lecce": {
+    "lat": 40.3540962,
+    "lon": 18.1734569,
+    "source": "arcgis:PointAddress:100 (Via Giacomo Matteotti 31, 73100, Lecce)"
+  },
+  "VIA LAZIO 23 || Lecce": {
+    "lat": 40.3445707,
+    "lon": 18.176165,
+    "source": "arcgis:StreetAddressExt:98.9 (Via Lazio 23, 73100, Lecce)"
+  },
+  "PIAZZA MAZZINI 5 || Lecce": {
+    "lat": 40.3539083,
+    "lon": 18.1787629,
+    "source": "arcgis:PointAddress:100 (Piazza Giuseppe Mazzini 5, 73100, Lecce)"
+  },
+  "VIA DI VASTE 38 || Lecce": {
+    "lat": 40.3557561,
+    "lon": 18.1645081,
+    "source": "arcgis:PointAddress:100 (Via di Vaste 38, 73100, Lecce)"
+  },
+  "VIA REDIPUGLIA 22/A || Lecce": {
+    "lat": 40.3525707,
+    "lon": 18.1612594,
+    "source": "arcgis:PointAddress:100 (Via Redipuglia 22, 73100, Lecce)"
+  },
+  "Via O. Massa, 8 || Lecce": {
+    "lat": 40.3534322,
+    "lon": 18.1844573,
+    "source": "arcgis:PointAddress:100 (Via Oronzo Massa 8, 73100, Lecce)"
+  },
+  "VIA DELLE ANIME 45 || Lecce": {
+    "lat": 40.3538711,
+    "lon": 18.1606092,
+    "source": "arcgis:PointAddress:100 (Via delle Anime 45, 73100, Lecce)"
+  },
+  "VIA LEUCA 35 || Lecce": {
+    "lat": 40.3471013,
+    "lon": 18.1736394,
+    "source": "arcgis:PointAddress:100 (Via di Leuca 35, 73100, Lecce)"
+  },
+  "Via Cesare Battisti, 96 B/C || Lecce": {
+    "lat": 40.3549372,
+    "lon": 18.1836918,
+    "source": "arcgis:PointAddress:100 (Via Cesare Battisti 96, 73100, Lecce)"
+  },
+  "Via Adriatica, 129/129A || Lecce": {
+    "lat": 40.365709,
+    "lon": 18.169247,
+    "source": "arcgis:PointAddress:100 (Via Adriatica 129, 73100, Lecce)"
+  },
+  "Via B. Mazzarella, 31/33 || Lecce": {
+    "lat": 40.3515517,
+    "lon": 18.1797374,
+    "source": "arcgis:PointAddress:100 (Via Bonaventura Mazzarella 31, 73100, Lecce)"
+  },
+  "Via Giacomo Leopardi, 92 || Lecce": {
+    "lat": 40.3613477,
+    "lon": 18.1799527,
+    "source": "arcgis:PointAddress:100 (Via Giacomo Leopardi 92, 73100, Lecce)"
+  },
+  "Via Vittorio Alfieri, 25/27 || Lecce": {
+    "lat": 40.3431578,
+    "lon": 18.1777197,
+    "source": "arcgis:PointAddress:99.34 (Viale Vittorio Alfieri 25, 73100, Lecce)"
+  },
+  "Via Cerrate Casale, 31 || Lecce": {
+    "lat": 40.3563547,
+    "lon": 18.16389,
+    "source": "arcgis:PointAddress:86.16 (Via Casale Cerrate 31, 73100, Lecce)"
+  },
+  "Via Imperatore Adriano, 6/B || Lecce": {
+    "lat": 40.3553603,
+    "lon": 18.176636,
+    "source": "arcgis:StreetAddress:100 (Via Imperatore Adriano 6, 73100, Lecce)"
+  },
+  "Corte dei Cicala, 1 || Lecce": {
+    "lat": 40.3528134,
+    "lon": 18.1705353,
+    "source": "arcgis:PointAddress:100 (Corte dei Cicala 1, 73100, Lecce)"
+  },
+  "Piazza Ludovico Ariosto 11 || Lecce": {
+    "lat": 40.3581907,
+    "lon": 18.1793637,
+    "source": "arcgis:PointAddress:100 (Piazza Ludovico Ariosto 11, 73100, Lecce)"
+  },
+  "Via Roberto di Biccari 32 || Lecce": {
+    "lat": 40.3526481,
+    "lon": 18.1737517,
+    "source": "arcgis:PointAddress:100 (Via Roberto di Biccari 32, 73100, Lecce)"
+  },
+  "Via Ascanio Grandi 7/9/11 || Lecce": {
+    "lat": 40.3514753,
+    "lon": 18.1725622,
+    "source": "arcgis:PointAddress:100 (Via Ascanio Grandi 7, 73100, Lecce)"
+  },
+  "Piazza Mazzini 66 || Lecce": {
+    "lat": 40.3527194,
+    "lon": 18.1784053,
+    "source": "arcgis:PointAddress:100 (Piazza Giuseppe Mazzini 66, 73100, Lecce)"
+  },
+  "Via S. Trinchese 74 || Lecce": {
+    "lat": 40.3541096,
+    "lon": 18.1803428,
+    "source": "arcgis:PointAddress:100 (Via Salvatore Trinchese 74, 73100, Lecce)"
+  },
+  "V.le Rossini, 126-128 || Lecce": {
+    "lat": 40.3506734,
+    "lon": 18.1859323,
+    "source": "arcgis:PointAddress:100 (Viale Gioacchino Rossini 126, 73100, Lecce)"
+  },
+  "Via Isarco, 4/A-B || Lecce": {
+    "lat": 40.3731769,
+    "lon": 18.1593239,
+    "source": "arcgis:PointAddress:100 (Via Isarco 4, 73100, Lecce)"
+  },
+  "via N. Sauro, 32 || Lecce": {
+    "lat": 40.3523177,
+    "lon": 18.1784649,
+    "source": "arcgis:PointAddress:100 (Via Nazario Sauro 32, 73100, Lecce)"
+  },
+  "Via Marco Polo || Lecce": {
+    "lat": 40.3910331,
+    "lon": 18.3023897,
+    "source": "arcgis:StreetName:100 (Via Marco Polo, 73100, Lecce)"
+  },
+  "Via San Lazzaro, 36 || Lecce": {
+    "lat": 40.3496994,
+    "lon": 18.1793037,
+    "source": "arcgis:PointAddress:100 (Via San Lazzaro 36, 73100, Lecce)"
+  },
+  "Via Regina Elena, 1 e Via Coppola, 1 || Lecce": {
+    "lat": 40.3486369,
+    "lon": 18.1805864,
+    "source": "arcgis:PointAddress:100 (Via Regina Elena 1, 73100, Lecce)"
+  },
+  "Piazzetta Ludovico Ariosto, 35 || Lecce": {
+    "lat": 40.358701,
+    "lon": 18.1801075,
+    "source": "arcgis:PointAddress:99.45 (Piazza Ludovico Ariosto 35, 73100, Lecce)"
+  },
+  "Via Postumia, 13 || Lecce": {
+    "lat": 40.3190851,
+    "lon": 18.0900864,
+    "source": "arcgis:PointAddress:90.59 (Via Postumia 13, 73047, Monteroni di Lecce, Lecce)"
+  },
+  "Via San Domenico Savio, 12 || Lecce": {
+    "lat": 40.3615176,
+    "lon": 18.1805202,
+    "source": "arcgis:PointAddress:100 (Via San Domenico Savio 12, 73100, Lecce)"
+  },
+  "Via Libertini, 31 || Lecce": {
+    "lat": 40.3516343,
+    "lon": 18.1666308,
+    "source": "arcgis:PointAddress:100 (Via Giuseppe Libertini 31, 73100, Lecce)"
+  },
+  "Corso Vittorio Emanuele, 27 || Lecce": {
+    "lat": 40.352571,
+    "lon": 18.1697263,
+    "source": "arcgis:PointAddress:95.48 (Via Vittorio Emanuele II 27, 73100, Lecce)"
+  },
+  "Via San Lazzaro, 21 || Lecce": {
+    "lat": 40.3499451,
+    "lon": 18.1787479,
+    "source": "arcgis:PointAddress:100 (Via San Lazzaro 21, 73100, Lecce)"
+  },
+  "Via Nazario Sauro 26 || Lecce": {
+    "lat": 40.3525155,
+    "lon": 18.1784478,
+    "source": "arcgis:PointAddress:100 (Via Nazario Sauro 26, 73100, Lecce)"
+  },
+  "Via Amerigo Vespucci 11 || San Cataldo, Lecce": {
+    "lat": 40.3880097,
+    "lon": 18.3038427,
+    "source": "arcgis:StreetAddressExt:98.9 (Via Amerigo Vespucci 11, 73100, Lecce)"
+  },
+  "Piazza Sant'Oronzo 2 || Lecce": {
+    "lat": 40.3529023,
+    "lon": 18.1719868,
+    "source": "arcgis:PointAddress:100 (Piazza Sant'Oronzo 2, 73100, Lecce)"
+  },
+  "V.le Marconi, 51 || Lecce": {
+    "lat": 40.3512122,
+    "lon": 18.1758766,
+    "source": "arcgis:PointAddress:100 (Viale Guglielmo Marconi 51, 73100, Lecce)"
+  },
+  "Via Matteotti, 20/A || Lecce": {
+    "lat": 40.3541404,
+    "lon": 18.1728739,
+    "source": "arcgis:StreetAddress:100 (Via Giacomo Matteotti 20, 73100, Lecce)"
+  },
+  "Via Augusto Imperatore, 4 || Lecce": {
+    "lat": 40.3528399,
+    "lon": 18.1717979,
+    "source": "arcgis:PointAddress:100 (Via Augusto Imperatore 4, 73100, Lecce)"
+  },
+  "Via V. Emanuele II, 50 || Lecce": {
+    "lat": 40.353056,
+    "lon": 18.1709105,
+    "source": "arcgis:PointAddress:100 (Via Vittorio Emanuele II 50, 73100, Lecce)"
+  },
+  "V.le G. Leopardi, 36 || Lecce": {
+    "lat": 40.3620932,
+    "lon": 18.1784881,
+    "source": "arcgis:PointAddress:99.34 (Via Giacomo Leopardi 36, 73100, Lecce)"
+  },
+  "Via Vittorio Alfieri, 29 || Lecce": {
+    "lat": 40.3431328,
+    "lon": 18.1777495,
+    "source": "arcgis:StreetAddress:99.34 (Viale Vittorio Alfieri 29, 73100, Lecce)"
+  },
+  "Via M. Schipa, 2 || Lecce": {
+    "lat": 40.3517547,
+    "lon": 18.1799999,
+    "source": "arcgis:PointAddress:100 (Via Michelangelo Schipa 2, 73100, Lecce)"
+  },
+  "Via Taranto, 27 || Lecce": {
+    "lat": 40.3572795,
+    "lon": 18.1663548,
+    "source": "arcgis:PointAddress:100 (Via Taranto 27, 73100, Lecce)"
+  },
+  "Via Palazzo Conti di Lecce, 27 || Lecce": {
+    "lat": 40.3508117,
+    "lon": 18.1705648,
+    "source": "arcgis:StreetAddress:99.75 (Via del Palazzo dei Conti di Lecce 27, 73100, Lecce)"
+  },
+  "Via Del Mare, 7 || Lecce": {
+    "lat": 40.3559052,
+    "lon": 18.1818597,
+    "source": "arcgis:PointAddress:100 (Via del Mare 7, 73100, Lecce)"
+  },
+  "Via Giammatteo, 10/A || Lecce": {
+    "lat": 40.3630173,
+    "lon": 18.1763866,
+    "source": "arcgis:PointAddress:100 (Via Giammatteo 10, 73100, Lecce)"
+  },
+  "Via F. D'Amelio, n. 1 || Lecce": {
+    "lat": 40.3546841,
+    "lon": 18.1712387,
+    "source": "arcgis:PointAddress:95.37 (Via Francesco Antonio D'Amelio 1, 73100, Lecce)"
+  },
+  "Via S. Trinchese n. 2 || Lecce": {
+    "lat": 40.3535025,
+    "lon": 18.173309,
+    "source": "arcgis:PointAddress:100 (Via Salvatore Trinchese 2, 73100, Lecce)"
+  },
+  "P.zza S. Oronzo, 30 || Lecce": {
+    "lat": 40.3528626,
+    "lon": 18.1730963,
+    "source": "arcgis:PointAddress:100 (Piazza Sant'Oronzo 30, 73100, Lecce)"
+  },
+  "Via Argento, 14 || Lecce": {
+    "lat": 40.3614314,
+    "lon": 18.1734387,
+    "source": "arcgis:PointAddress:100 (Via Gaetano Argento 14, 73100, Lecce)"
+  },
+  "Via Marconi, 33 || Lecce": {
+    "lat": 40.3513728,
+    "lon": 18.1752151,
+    "source": "arcgis:PointAddress:99.34 (Viale Guglielmo Marconi 33, 73100, Lecce)"
+  },
+  "VIA Arcivescovo Petronelli, 1 || Lecce": {
+    "lat": 40.3523218,
+    "lon": 18.1692394,
+    "source": "arcgis:PointAddress:100 (Via Arcivescovo Petronelli 1, 73100, Lecce)"
+  },
+  "Via Novantacinquesimo Reggimento fanteria, 66 || Lecce": {
+    "lat": 40.3520416,
+    "lon": 18.1826012,
+    "source": "arcgis:PointAddress:88.93 (Via Novantacinquesimo Reggimento Fanteria 66, 73100, Lecce)"
+  },
+  "Via Guglielmo Paladini, 33 || Lecce": {
+    "lat": 40.3503291,
+    "lon": 18.1697638,
+    "source": "arcgis:PointAddress:100 (Via Guglielmo Paladini 33, 73100, Lecce)"
+  },
+  "Via C. Casetti, 9 || Lecce": {
+    "lat": 40.3454946,
+    "lon": 18.175311,
+    "source": "arcgis:PointAddress:96.86 (Via Antonio Costanzo Casetti 9, 73100, Lecce)"
+  },
+  "Via Palmieri, 17 || Lecce": {
+    "lat": 40.3529122,
+    "lon": 18.1686097,
+    "source": "arcgis:PointAddress:100 (Via Giuseppe Palmieri 17, 73100, Lecce)"
+  },
+  "Piazza S. Oronzo, 23 || Lecce": {
+    "lat": 40.3525037,
+    "lon": 18.1731127,
+    "source": "arcgis:PointAddress:100 (Piazza Sant'Oronzo 23, 73100, Lecce)"
+  },
+  "Via Torquato Tasso, 35 || Lecce": {
+    "lat": 40.3602315,
+    "lon": 18.1800739,
+    "source": "arcgis:PointAddress:100 (Via Torquato Tasso 35, 73100, Lecce)"
+  },
+  "V.le Leopardi, 48 || Lecce": {
+    "lat": 40.3620236,
+    "lon": 18.1786963,
+    "source": "arcgis:PointAddress:99.34 (Via Giacomo Leopardi 48, 73100, Lecce)"
+  },
+  "Via Ferrante Caracciolo, 2 || Lecce": {
+    "lat": 40.3492741,
+    "lon": 18.1793165,
+    "source": "arcgis:PointAddress:100 (Via Ferrante Caracciolo 2, 73100, Lecce)"
+  },
+  "Strada Vicinale Ghermi || Lecce": {
+    "lat": 40.3982512,
+    "lon": 18.1555886,
+    "source": "arcgis:StreetName:100 (Strada Vicinale Ghermi, 73100, Lecce)"
+  },
+  "Via Amba Alagi 54 || Lecce": {
+    "lat": 40.3402681,
+    "lon": 18.1793376,
+    "source": "arcgis:PointAddress:100 (Via Amba Alagi 54, 73100, Lecce)"
+  },
+  "Via B. Casale, 19 || Lecce": {
+    "lat": 40.3575342,
+    "lon": 18.1654104,
+    "source": "arcgis:StreetName:98.21 (Via Bagnara Casale, 73100, Lecce)"
+  },
+  "Piazzetta Castromediano, 10 || Lecce": {
+    "lat": 40.3541733,
+    "lon": 18.1723915,
+    "source": "arcgis:PointAddress:100 (Piazzetta Sigismondo Castromediano 10, 73100, Lecce)"
+  }
+}
