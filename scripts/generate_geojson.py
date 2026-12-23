@@ -817,7 +817,8 @@ def process_storiche(cache):
                 "fascia_riconoscimento": fascia_ric,
                 "targa_righe": plaque_lines,
                 "atto_dirigenziale": clean_prop(row.get("Atto dirigenziale")),
-                "coordinate_source": "geocoded",
+                # Solo la via, non il numero civico: posizione approssimativa sulla mappa
+                "coordinate_source": "approximate" if "StreetName" in coord_source else "geocoded",
                 **attivita_info.get(raw_id, {}),
             }
             features.append(
